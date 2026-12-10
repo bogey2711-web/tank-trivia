@@ -24,7 +24,7 @@ def make_records(cats_for):
             vkeys = {key(x) for v in vs for x in [v["name"]] + v["aliases"]}
             keep = key(f["name"])
             fal = [a for a in f["aliases"] if key(a) == keep or key(a) not in vkeys]
-            allc = fc or list(dict.fromkeys(c for v in vs for c in v["cats"]))
+            allc = list(dict.fromkeys(fc + [c for v in vs for c in v["cats"]]))
             records.append(dict(base, id=f["id"], name=f["name"], aliases=fal, family=f["id"], familyName=f["name"],
                                 isFamily=True, isVariant=False, cats=allc))
             records.extend(vs)

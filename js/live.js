@@ -4,9 +4,9 @@
 (function (root) {
   "use strict";
   const API = "https://commons.wikimedia.org/w/api.php";
-  const CACHE_KEY = "tt.live.v3.", TTL = 1000 * 60 * 60 * 24 * 14, MAX = 24;
+  const CACHE_KEY = "tt.live.v4.", TTL = 1000 * 60 * 60 * 24 * 14, MAX = 24;
   const BAD = /plaque|model|diagram|drawing|\.svg|blueprint|interior|toy|lego|world of tanks|wot|screenshot|map|logo|badge|insignia|poster|stamp|painting|illustration|cutaway|turret ring|engine|gearbox|crew|soldiers|infantry|statue|sticker|cartoon|war thunder|diorama|paper|render|sketch|kit |trailer|train|rail|ship|aircraft|cover|book|document|scan|manual|drive ?train|damaged|wreck|destroyed|burning|knocked|hetzer|jagdpanzer|marder|stug|sturmgesch|bergepanzer|munition/i;
-  const BAD_SUB = /hetzer|jagdpanzer|marder|flak|bergepanzer|munition|ammunition|brummbar|stug|sturmgesch|wespe|hummel|nashorn|replica|model|interior|detail|engine|plans|drawing|in art|in games|video|maintenance|accident|wreck|toy|miniature|crew|people|soldiers|monument|memorial|signs|stamps|insignia|markings|recovery|bridge|mine ?clear|flamm|crocodile|avre|ambulance|chassis|unidentified|trailer|logistics/i;
+  const BAD_SUB = /destroyed|abandoned|wreck|autoloader|terminator|koalitsiya|prokhod|mock-?up|scale|videos?|firing|diesel|object \\d|hetzer|jagdpanzer|marder|flak|bergepanzer|munition|ammunition|brummbar|stug|sturmgesch|wespe|hummel|nashorn|replica|model|interior|detail|engine|plans|drawing|in art|in games|video|maintenance|accident|wreck|toy|miniature|crew|people|soldiers|monument|memorial|signs|stamps|insignia|markings|recovery|bridge|mine ?clear|flamm|crocodile|avre|ambulance|chassis|unidentified|trailer|logistics/i;
   const OK_LIC = /^(cc[- ]by|cc0|public domain|pd|attribution|gfdl|fal|ogl|open government)/i;
 
   const strip = s => (s || "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").trim();
@@ -42,13 +42,21 @@
     return ((d.query || {}).pages || []).map(p => usable(p.title, (p.imageinfo || [])[0])).filter(Boolean);
   }
 
-  async function fetchVehicle(v) {
-    const cats = (v.cats || []).slice(0, 2); // categories were verified against Commons at build time; no guessing here
-    if (!cats.length) return [];
-    const cat = cats[0];
+  const alnum = t => t.toLowerCase().replace(/^category:/, "").replace(/\b(tanks?|\(tank\))\b/g, "").replace(/[^a-z0-9]/g, "");
+
+  async function subcatsOf(cat) {
     const sd = await api({ action: "query", list: "categorymembers", cmtitle: cat, cmtype: "subcat", cmlimit: 100 });
-    const subs = shuffle(((sd.query || {}).categorymembers || []).map(m => m.title).filter(t => !BAD_SUB.test(t))).slice(0, 6);
-    const lists = (await Promise.all(cats.slice(1).concat([cat], subs).map(c => filesIn(c).catch(() => [])))).map(shuffle);
+    const key = alnum(cat);
+    // only sub-categories that are named after the same vehicle (drops BMO-T, TOS-1, Junkers T 26, ...)
+    return ((sd.query || {}).categorymembers || []).map(m => m.title).filter(t => !BAD_SUB.test(t) && alnum(t).includes(key));
+  }
+
+  async function fetchVehicle(v) {
+    const cats = (v.cats || []).map(c => "Category:" + c); // verified against Commons at build time; never guessed here
+    if (!cats.length) return [];
+    const sources = shuffle(cats.slice()).slice(0, 8);
+    const subs = shuffle((await Promise.all(sources.slice(0, 2).map(c => subcatsOf(c).catch(() => [])))).flat()).slice(0, 5);
+    const lists = (await Promise.all(sources.concat(subs).map(c => filesIn(c).catch(() => [])))).map(shuffle);
     const pick = [], seen = new Set();
     for (let i = 0; pick.length < MAX && lists.some(l => i < l.length); i++)
       for (const l of lists) if (i < l.length && !seen.has(l[i].k) && pick.length < MAX) { pick.push(l[i]); seen.add(l[i].k); }

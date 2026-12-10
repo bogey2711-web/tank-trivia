@@ -5,8 +5,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import fetch_candidates as f
 ver = json.loads((f.ROOT / "tools" / "verified_cats.json").read_text())
 out = open(f.ROOT / "tools" / "work" / "subcats.txt", "a")
-for vid in sys.argv[1:]:
-    cs = sorted(ver.get(vid, []), key=lambda x: -(x["files"] + 3 * x["subs"]))
+for arg in sys.argv[1:]:
+    vid, _, explicit = arg.partition(":")   # "m1" or "m1:M1 Abrams tanks"
+    cs = [dict(cat=explicit, files=0, subs=0)] if explicit else sorted(ver.get(vid, []), key=lambda x: -(x["files"] + 3 * x["subs"]))
     if not cs: out.write(f"{vid}\t(no verified category)\n"); continue
     cat = "Category:" + cs[0]["cat"]
     cont, rows = {}, []
