@@ -94,11 +94,16 @@ def usable(title, ii):
                 author=clean(em.get("Artist", {}).get("value", ""))[:80] or "Unknown",
                 license=lic, desc=desc)
 
-def search_files(cat, offset=0):
-    q = f'deepcat:"{cat}" filetype:bitmap'
-    d = call({"action": "query", "generator": "search", "gsrsearch": q, "gsrnamespace": 6, "gsrlimit": 50,
-              "gsroffset": offset, "gsrsort": "random", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
-              "iiurlwidth": 960,
+BAD_SUB = re.compile(r"hetzer|jagdpanzer|marder|flak|bergepanzer|munition|ammunition|brummbar|stug|sturmgesch|wespe|hummel|"
+                     r"nashorn|replica|model|interior|detail|engine|plans|drawing|in art|in games|video|maintenance|accident|wreck|"
+                     r"toy|miniature|crew|people|soldiers|monument|memorial|museum exhibit|signs|stamps|insignia|markings|"
+                     r"recovery|bridge|mine ?clear|flamm|crocodile|avre|armoured recovery|arv|ambulance|chassis|prototype drawings|"
+                     r"unidentified|trailer|logistics|\bsd\.? ?kfz", re.I)
+
+def cat_files(cat, limit=50):
+    """Files directly in `cat`, with image info, in a single API call."""
+    d = call({"action": "query", "generator": "categorymembers", "gcmtitle": cat, "gcmtype": "file", "gcmlimit": limit,
+              "gcmsort": "timestamp", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 960,
               "iiextmetadatafilter": "LicenseShortName|Artist|ImageDescription"})
     out = []
     for p in d.get("query", {}).get("pages", []):
@@ -107,22 +112,38 @@ def search_files(cat, offset=0):
             out.append((p["title"], ii))
     return out
 
+def subcats(cat):
+    d = call({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": "subcat", "cmlimit": 200})
+    return [m["title"] for m in d["query"]["categorymembers"] if not BAD_SUB.search(m["title"])]
+
 def gather(tank):
+    rnd = random.Random(tank["id"])
     for c in tank["cats"]:
-        good, seen = [], 0
-        for off in (0, 50):
-            res = search_files(c, off)
-            seen += len(res)
-            for t, ii in res:
-                u = usable(t, ii)
-                if u and u["file"] not in {g["file"] for g in good}:
-                    good.append(u)
-            if len(good) >= MAX_PER_TANK + 6 or len(res) < 50:
+        cat = "Category:" + c
+        subs = subcats(cat)
+        rnd.shuffle(subs)
+        buckets = {}
+        for src in [cat] + subs[:14]:
+            res = cat_files(src)
+            got = [u for t, ii in res for u in [usable(t, ii)] if u]
+            if got:
+                buckets[src] = got
+            n = sum(len(v) for v in buckets.values())
+            print(f"  [{tank['id']}] {src}: {len(res)} files, {len(got)} usable (total {n})", flush=True)
+            if n >= 48:
                 break
-        print(f"[{tank['id']}] deepcat:{c}: {seen} files seen, {len(good)} usable", flush=True)
-        if len(good) >= 6:
-            random.Random(tank["id"]).shuffle(good)
-            return dict(category=c, images=good[:MAX_PER_TANK])
+        # balanced sampling across the category and its variant subcategories
+        pick, seen, i = [], set(), 0
+        lists = list(buckets.values())
+        for l in lists: rnd.shuffle(l)
+        while len(pick) < MAX_PER_TANK and any(i < len(l) for l in lists):
+            for l in lists:
+                if i < len(l) and l[i]["file"] not in seen and len(pick) < MAX_PER_TANK:
+                    pick.append(l[i]); seen.add(l[i]["file"])
+            i += 1
+        print(f"[{tank['id']}] {c}: {len(pick)} candidates from {len(buckets)} categories", flush=True)
+        if len(pick) >= 6:
+            return dict(category=cat, images=pick)
     return None
 
 def main():
