@@ -1,0 +1,1191 @@
+{
+ "panzer1": [
+  {
+   "cat": "Panzerkampfwagen I",
+   "files": 2,
+   "subs": 10
+  }
+ ],
+ "panzer2": [
+  {
+   "cat": "Panzerkampfwagen II",
+   "files": 3,
+   "subs": 13
+  }
+ ],
+ "panzer3": [
+  {
+   "cat": "Panzerkampfwagen III",
+   "files": 12,
+   "subs": 23
+  }
+ ],
+ "panzer4": [
+  {
+   "cat": "Panzerkampfwagen IV",
+   "files": 20,
+   "subs": 19
+  }
+ ],
+ "pz38t": [
+  {
+   "cat": "Panzerkampfwagen 38(t)",
+   "files": 1,
+   "subs": 10
+  },
+  {
+   "cat": "LT vz. 38",
+   "files": 23,
+   "subs": 3
+  }
+ ],
+ "panther": [
+  {
+   "cat": "Panzerkampfwagen V Panther",
+   "files": 8,
+   "subs": 12
+  }
+ ],
+ "tiger1": [
+  {
+   "cat": "Panzerkampfwagen VI Tiger I",
+   "files": 16,
+   "subs": 17
+  }
+ ],
+ "tiger2": [
+  {
+   "cat": "Panzerkampfwagen VI Tiger II",
+   "files": 16,
+   "subs": 15
+  }
+ ],
+ "t26": [
+  {
+   "cat": "T-26",
+   "files": 0,
+   "subs": 13
+  }
+ ],
+ "bt7": [
+  {
+   "cat": "BT-7",
+   "files": 14,
+   "subs": 6
+  },
+  {
+   "cat": "BT-5",
+   "files": 18,
+   "subs": 2
+  }
+ ],
+ "t34": [
+  {
+   "cat": "T-34 tanks",
+   "files": 4,
+   "subs": 16
+  }
+ ],
+ "kv1": [
+  {
+   "cat": "KV-1",
+   "files": 44,
+   "subs": 10
+  }
+ ],
+ "kv2": [
+  {
+   "cat": "KV-2",
+   "files": 11,
+   "subs": 2
+  }
+ ],
+ "is2": [
+  {
+   "cat": "IS-2",
+   "files": 33,
+   "subs": 9
+  }
+ ],
+ "m4": [
+  {
+   "cat": "M4 Sherman",
+   "files": 98,
+   "subs": 18
+  }
+ ],
+ "m26": [
+  {
+   "cat": "M26 Pershing",
+   "files": 22,
+   "subs": 8
+  }
+ ],
+ "m3lee": [
+  {
+   "cat": "M3 Lee",
+   "files": 12,
+   "subs": 18
+  }
+ ],
+ "m3stuart": [
+  {
+   "cat": "M3 Stuart",
+   "files": 123,
+   "subs": 3
+  },
+  {
+   "cat": "M5 Stuart",
+   "files": 31,
+   "subs": 4
+  }
+ ],
+ "m24": [
+  {
+   "cat": "M24 Chaffee",
+   "files": 50,
+   "subs": 4
+  }
+ ],
+ "churchill": [
+  {
+   "cat": "Churchill",
+   "files": 1,
+   "subs": 0
+  },
+  {
+   "cat": "Churchill tanks",
+   "files": 12,
+   "subs": 16
+  }
+ ],
+ "cromwell": [
+  {
+   "cat": "Cromwell tanks",
+   "files": 8,
+   "subs": 9
+  }
+ ],
+ "comet": [
+  {
+   "cat": "Comet tanks",
+   "files": 55,
+   "subs": 5
+  }
+ ],
+ "matilda": [
+  {
+   "cat": "Matilda II tank",
+   "files": 104,
+   "subs": 7
+  }
+ ],
+ "valentine": [
+  {
+   "cat": "Valentine tank",
+   "files": 23,
+   "subs": 9
+  },
+  {
+   "cat": "Valentine",
+   "files": 18,
+   "subs": 0
+  }
+ ],
+ "crusader": [
+  {
+   "cat": "Crusader tank",
+   "files": 70,
+   "subs": 8
+  }
+ ],
+ "charb1": [
+  {
+   "cat": "Char B1",
+   "files": 7,
+   "subs": 4
+  }
+ ],
+ "s35": [
+  {
+   "cat": "SOMUA S35",
+   "files": 11,
+   "subs": 8
+  }
+ ],
+ "chiha": [
+  {
+   "cat": "Type 97 Chi-Ha",
+   "files": 38,
+   "subs": 10
+  }
+ ],
+ "hago": [
+  {
+   "cat": "Type 95 Ha-Go",
+   "files": 44,
+   "subs": 4
+  }
+ ],
+ "m41": [
+  {
+   "cat": "M41 Walker Bulldog",
+   "files": 40,
+   "subs": 6
+  }
+ ],
+ "m47": [
+  {
+   "cat": "M47 Patton",
+   "files": 30,
+   "subs": 9
+  }
+ ],
+ "m48": [],
+ "m60": [],
+ "m551": [
+  {
+   "cat": "M551 Sheridan",
+   "files": 38,
+   "subs": 4
+  }
+ ],
+ "t54": [
+  {
+   "cat": "T-54 tanks",
+   "files": 51,
+   "subs": 6
+  }
+ ],
+ "t55": [
+  {
+   "cat": "T-55 tanks",
+   "files": 94,
+   "subs": 9
+  }
+ ],
+ "t62": [
+  {
+   "cat": "T-62 tanks",
+   "files": 15,
+   "subs": 10
+  }
+ ],
+ "t64": [
+  {
+   "cat": "T-64 tanks",
+   "files": 11,
+   "subs": 20
+  }
+ ],
+ "t72": [
+  {
+   "cat": "T-72 tanks",
+   "files": 34,
+   "subs": 50
+  }
+ ],
+ "t80": [
+  {
+   "cat": "T-80",
+   "files": 4,
+   "subs": 0
+  },
+  {
+   "cat": "T-80 tanks",
+   "files": 18,
+   "subs": 24
+  }
+ ],
+ "is3": [
+  {
+   "cat": "IS-3",
+   "files": 17,
+   "subs": 6
+  }
+ ],
+ "t10": [
+  {
+   "cat": "T-10 tanks",
+   "files": 1,
+   "subs": 6
+  }
+ ],
+ "pt76": [
+  {
+   "cat": "PT-76 tanks",
+   "files": 23,
+   "subs": 6
+  }
+ ],
+ "type59": [
+  {
+   "cat": "Type 59 tanks",
+   "files": 10,
+   "subs": 8
+  }
+ ],
+ "centurion": [
+  {
+   "cat": "Centurion tanks",
+   "files": 37,
+   "subs": 8
+  }
+ ],
+ "chieftain": [
+  {
+   "cat": "Chieftain tanks",
+   "files": 54,
+   "subs": 13
+  }
+ ],
+ "conqueror": [
+  {
+   "cat": "Conqueror tanks",
+   "files": 3,
+   "subs": 4
+  }
+ ],
+ "challenger1": [
+  {
+   "cat": "Challenger 1 tanks",
+   "files": 22,
+   "subs": 5
+  }
+ ],
+ "leopard1": [
+  {
+   "cat": "Leopard 1 tanks",
+   "files": 30,
+   "subs": 8
+  }
+ ],
+ "leopard2": [
+  {
+   "cat": "Leopard 2 tanks",
+   "files": 24,
+   "subs": 9
+  }
+ ],
+ "amx30": [
+  {
+   "cat": "AMX-30 tanks",
+   "files": 38,
+   "subs": 10
+  }
+ ],
+ "amx13": [
+  {
+   "cat": "AMX-13 tanks",
+   "files": 17,
+   "subs": 4
+  }
+ ],
+ "strv103": [
+  {
+   "cat": "Stridsvagn 103",
+   "files": 22,
+   "subs": 8
+  }
+ ],
+ "merkava": [
+  {
+   "cat": "Merkava tanks",
+   "files": 17,
+   "subs": 11
+  }
+ ],
+ "m1": [
+  {
+   "cat": "M1A1 Abrams",
+   "files": 325,
+   "subs": 9
+  },
+  {
+   "cat": "M1A2 Abrams",
+   "files": 473,
+   "subs": 6
+  },
+  {
+   "cat": "M1 Abrams tanks",
+   "files": 137,
+   "subs": 14
+  }
+ ],
+ "type61": [],
+ "type74": [],
+ "challenger2": [
+  {
+   "cat": "Challenger 2 tanks",
+   "files": 13,
+   "subs": 8
+  }
+ ],
+ "leclerc": [
+  {
+   "cat": "Leclerc tanks",
+   "files": 8,
+   "subs": 3
+  }
+ ],
+ "t90": [
+  {
+   "cat": "T-90 tanks",
+   "files": 15,
+   "subs": 18
+  }
+ ],
+ "t14": [],
+ "k1": [
+  {
+   "cat": "K1",
+   "files": 8,
+   "subs": 0
+  }
+ ],
+ "k2": [
+  {
+   "cat": "K2 Black Panther",
+   "files": 37,
+   "subs": 4
+  }
+ ],
+ "type10": [],
+ "type90": [],
+ "type99": [
+  {
+   "cat": "Type 99 tanks",
+   "files": 11,
+   "subs": 3
+  }
+ ],
+ "type96": [
+  {
+   "cat": "Type 96 tanks",
+   "files": 6,
+   "subs": 3
+  }
+ ],
+ "type15": [
+  {
+   "cat": "Type 15 tank",
+   "files": 2,
+   "subs": 0
+  }
+ ],
+ "vt4": [
+  {
+   "cat": "VT-4 tanks",
+   "files": 4,
+   "subs": 0
+  }
+ ],
+ "ariete": [],
+ "arjun": [
+  {
+   "cat": "Arjun tanks",
+   "files": 43,
+   "subs": 2
+  }
+ ],
+ "altay": [
+  {
+   "cat": "Altay (tank)",
+   "files": 5,
+   "subs": 0
+  }
+ ],
+ "oplot": [],
+ "alkhalid": [
+  {
+   "cat": "MBT-2000",
+   "files": 1,
+   "subs": 2
+  },
+  {
+   "cat": "Al-Khalid tanks",
+   "files": 3,
+   "subs": 0
+  }
+ ],
+ "pt91": [
+  {
+   "cat": "PT-91 Twardy tanks",
+   "files": 94,
+   "subs": 7
+  }
+ ],
+ "t72_ural": [
+  {
+   "cat": "T-72 tanks",
+   "files": 34,
+   "subs": 50
+  }
+ ],
+ "t72_a": [
+  {
+   "cat": "T-72A",
+   "files": 31,
+   "subs": 3
+  }
+ ],
+ "t72_m": [
+  {
+   "cat": "T-72M",
+   "files": 38,
+   "subs": 0
+  }
+ ],
+ "t72_m1": [
+  {
+   "cat": "T-72M1",
+   "files": 68,
+   "subs": 3
+  }
+ ],
+ "t72_s": [
+  {
+   "cat": "T-72S",
+   "files": 147,
+   "subs": 0
+  }
+ ],
+ "t72_b": [
+  {
+   "cat": "T-72B",
+   "files": 213,
+   "subs": 1
+  }
+ ],
+ "t72_ba": [
+  {
+   "cat": "T-72BA",
+   "files": 14,
+   "subs": 1
+  }
+ ],
+ "t72_b3": [],
+ "t72_b3m": [],
+ "t72_av": [
+  {
+   "cat": "T-72AV",
+   "files": 17,
+   "subs": 1
+  }
+ ],
+ "t90_early": [
+  {
+   "cat": "T-90 tanks",
+   "files": 15,
+   "subs": 18
+  }
+ ],
+ "t90_a": [
+  {
+   "cat": "T-90A",
+   "files": 184,
+   "subs": 2
+  }
+ ],
+ "t90_s": [
+  {
+   "cat": "T-90S",
+   "files": 30,
+   "subs": 4
+  }
+ ],
+ "t90_m": [
+  {
+   "cat": "T-90M",
+   "files": 55,
+   "subs": 1
+  }
+ ],
+ "t90_ms": [
+  {
+   "cat": "T-90MS",
+   "files": 42,
+   "subs": 0
+  }
+ ],
+ "t90_sm": [],
+ "t90_bhishma": [],
+ "m1_m1": [],
+ "m1_m1ip": [],
+ "m1_m1a1": [
+  {
+   "cat": "M1A1 Abrams",
+   "files": 325,
+   "subs": 9
+  }
+ ],
+ "m1_m1a1sa": [],
+ "m1_m1a2": [
+  {
+   "cat": "M1A2 Abrams",
+   "files": 473,
+   "subs": 6
+  }
+ ],
+ "m1_m1a2sep": [],
+ "m1_m1a2sepv2": [],
+ "m1_m1a2sepv3": [],
+ "leopard2_a4": [
+  {
+   "cat": "Leopard 2A4",
+   "files": 24,
+   "subs": 17
+  }
+ ],
+ "leopard2_a5": [
+  {
+   "cat": "Leopard 2A5",
+   "files": 9,
+   "subs": 6
+  }
+ ],
+ "leopard2_a6": [
+  {
+   "cat": "Leopard 2A6",
+   "files": 2,
+   "subs": 10
+  }
+ ],
+ "leopard2_a7": [
+  {
+   "cat": "Leopard 2A7",
+   "files": 3,
+   "subs": 3
+  }
+ ],
+ "leopard2_a7v": [],
+ "leopard2_a8": [
+  {
+   "cat": "Leopard 2A8",
+   "files": 0,
+   "subs": 1
+  }
+ ],
+ "leopard2_strv122": [
+  {
+   "cat": "Stridsvagn 122",
+   "files": 98,
+   "subs": 1
+  }
+ ],
+ "leopard2_e": [],
+ "leopard2_pl": [
+  {
+   "cat": "Leopard 2PL",
+   "files": 31,
+   "subs": 0
+  }
+ ],
+ "t80_t80": [
+  {
+   "cat": "T-80",
+   "files": 4,
+   "subs": 0
+  },
+  {
+   "cat": "T-80 tanks",
+   "files": 18,
+   "subs": 24
+  }
+ ],
+ "t80_b": [
+  {
+   "cat": "T-80B",
+   "files": 3,
+   "subs": 1
+  }
+ ],
+ "t80_bv": [
+  {
+   "cat": "T-80BV",
+   "files": 103,
+   "subs": 2
+  }
+ ],
+ "t80_u": [
+  {
+   "cat": "T-80U",
+   "files": 252,
+   "subs": 0
+  }
+ ],
+ "t80_ud": [
+  {
+   "cat": "T-80UD",
+   "files": 6,
+   "subs": 5
+  }
+ ],
+ "t80_ue1": [
+  {
+   "cat": "T-80UE-1",
+   "files": 31,
+   "subs": 1
+  }
+ ],
+ "t80_bvm": [
+  {
+   "cat": "T-80BVM",
+   "files": 29,
+   "subs": 0
+  }
+ ],
+ "t64_a": [
+  {
+   "cat": "T-64A",
+   "files": 3,
+   "subs": 3
+  }
+ ],
+ "t64_b": [
+  {
+   "cat": "T-64B",
+   "files": 38,
+   "subs": 1
+  }
+ ],
+ "t64_bv": [
+  {
+   "cat": "T-64BV",
+   "files": 173,
+   "subs": 8
+  }
+ ],
+ "t64_bm": [
+  {
+   "cat": "T-64BM",
+   "files": 32,
+   "subs": 1
+  }
+ ],
+ "t54_early": [
+  {
+   "cat": "T-54 tanks",
+   "files": 51,
+   "subs": 6
+  }
+ ],
+ "t54_a": [
+  {
+   "cat": "T-54A tanks",
+   "files": 9,
+   "subs": 6
+  }
+ ],
+ "t54_b": [],
+ "t55_t55": [
+  {
+   "cat": "T-55 tanks",
+   "files": 94,
+   "subs": 9
+  }
+ ],
+ "t55_a": [
+  {
+   "cat": "T-55A",
+   "files": 29,
+   "subs": 8
+  }
+ ],
+ "t55_am": [
+  {
+   "cat": "T-55AM",
+   "files": 16,
+   "subs": 4
+  }
+ ],
+ "t55_m": [
+  {
+   "cat": "T-55M",
+   "files": 2,
+   "subs": 0
+  }
+ ],
+ "t62_t62": [
+  {
+   "cat": "T-62 tanks",
+   "files": 15,
+   "subs": 10
+  }
+ ],
+ "t62_m": [
+  {
+   "cat": "T-62M",
+   "files": 10,
+   "subs": 2
+  }
+ ],
+ "m60_m60": [
+  {
+   "cat": "M60 tanks",
+   "files": 82,
+   "subs": 14
+  }
+ ],
+ "m60_a1": [
+  {
+   "cat": "M60A1",
+   "files": 114,
+   "subs": 3
+  }
+ ],
+ "m60_a2": [
+  {
+   "cat": "M60A2",
+   "files": 6,
+   "subs": 1
+  }
+ ],
+ "m60_a3": [
+  {
+   "cat": "M60A3",
+   "files": 71,
+   "subs": 3
+  }
+ ],
+ "m48_a1": [
+  {
+   "cat": "M48A1 tanks",
+   "files": 63,
+   "subs": 7
+  }
+ ],
+ "m48_a2": [
+  {
+   "cat": "M48A2 tanks",
+   "files": 10,
+   "subs": 1
+  }
+ ],
+ "m48_a3": [
+  {
+   "cat": "M48A3 tanks",
+   "files": 25,
+   "subs": 2
+  }
+ ],
+ "m48_a5": [
+  {
+   "cat": "M48A5 tanks",
+   "files": 25,
+   "subs": 3
+  }
+ ],
+ "leopard1_a1": [
+  {
+   "cat": "Leopard 1A1",
+   "files": 3,
+   "subs": 1
+  }
+ ],
+ "leopard1_a3": [
+  {
+   "cat": "Leopard 1A3",
+   "files": 6,
+   "subs": 4
+  }
+ ],
+ "leopard1_a4": [
+  {
+   "cat": "Leopard 1A4",
+   "files": 2,
+   "subs": 1
+  }
+ ],
+ "leopard1_a5": [
+  {
+   "cat": "Leopard 1A5",
+   "files": 29,
+   "subs": 3
+  }
+ ],
+ "merkava_mk1": [
+  {
+   "cat": "Merkava Mk I tanks",
+   "files": 96,
+   "subs": 1
+  }
+ ],
+ "merkava_mk2": [
+  {
+   "cat": "Merkava Mk II tanks",
+   "files": 74,
+   "subs": 1
+  }
+ ],
+ "merkava_mk3": [
+  {
+   "cat": "Merkava Mk III tanks",
+   "files": 74,
+   "subs": 2
+  }
+ ],
+ "merkava_mk4": [
+  {
+   "cat": "Merkava Mk IV tanks",
+   "files": 65,
+   "subs": 3
+  }
+ ],
+ "merkava_mk4m": [],
+ "centurion_mk3": [
+  {
+   "cat": "Centurion Mk 3",
+   "files": 2,
+   "subs": 3
+  }
+ ],
+ "centurion_mk5": [
+  {
+   "cat": "Centurion Mk 5",
+   "files": 10,
+   "subs": 5
+  }
+ ],
+ "centurion_mk13": [
+  {
+   "cat": "Centurion Mk 13",
+   "files": 0,
+   "subs": 1
+  }
+ ],
+ "chieftain_mk3": [],
+ "chieftain_mk5": [],
+ "m4_m4": [
+  {
+   "cat": "M4 Sherman",
+   "files": 98,
+   "subs": 18
+  }
+ ],
+ "m4_m4_105": [],
+ "m4_a1": [
+  {
+   "cat": "M4A1 Sherman",
+   "files": 49,
+   "subs": 9
+  }
+ ],
+ "m4_a2": [
+  {
+   "cat": "M4A2 Sherman",
+   "files": 20,
+   "subs": 7
+  }
+ ],
+ "m4_a3": [
+  {
+   "cat": "M4A3 Sherman",
+   "files": 9,
+   "subs": 11
+  }
+ ],
+ "m4_a3_76w": [],
+ "m4_a3e2": [
+  {
+   "cat": "M4A3E2 tanks",
+   "files": 1,
+   "subs": 2
+  },
+  {
+   "cat": "Jumbo",
+   "files": 20,
+   "subs": 4
+  }
+ ],
+ "m4_a3e8": [
+  {
+   "cat": "M4A3E8 tanks",
+   "files": 23,
+   "subs": 4
+  }
+ ],
+ "m4_a4": [
+  {
+   "cat": "M4A4 Sherman",
+   "files": 18,
+   "subs": 4
+  }
+ ],
+ "m4_firefly": [
+  {
+   "cat": "Sherman Firefly",
+   "files": 0,
+   "subs": 8
+  }
+ ],
+ "panzer4_d": [
+  {
+   "cat": "Panzerkampfwagen IV Ausführung D",
+   "files": 1,
+   "subs": 4
+  }
+ ],
+ "panzer4_f2": [],
+ "panzer4_g": [
+  {
+   "cat": "Panzerkampfwagen IV Ausführung G",
+   "files": 8,
+   "subs": 3
+  }
+ ],
+ "panzer4_h": [
+  {
+   "cat": "Panzerkampfwagen IV Ausführung H",
+   "files": 5,
+   "subs": 4
+  }
+ ],
+ "panzer4_j": [
+  {
+   "cat": "Panzerkampfwagen IV Ausführung J",
+   "files": 7,
+   "subs": 3
+  }
+ ],
+ "panzer3_j": [
+  {
+   "cat": "Panzerkampfwagen III Ausführung J",
+   "files": 1,
+   "subs": 0
+  }
+ ],
+ "panzer3_l": [
+  {
+   "cat": "Panzerkampfwagen III Ausführung L",
+   "files": 12,
+   "subs": 3
+  }
+ ],
+ "panzer3_m": [
+  {
+   "cat": "Panzerkampfwagen III Ausführung M",
+   "files": 3,
+   "subs": 1
+  }
+ ],
+ "panzer3_n": [
+  {
+   "cat": "Panzerkampfwagen III Ausführung N",
+   "files": 2,
+   "subs": 1
+  }
+ ],
+ "panther_d": [],
+ "panther_a": [],
+ "panther_g": [],
+ "tiger2_porsche": [
+  {
+   "cat": "Panzerkampfwagen VI Tiger II with Porsche turret",
+   "files": 19,
+   "subs": 3
+  }
+ ],
+ "t34_76": [
+  {
+   "cat": "T-34-76 tanks",
+   "files": 14,
+   "subs": 5
+  },
+  {
+   "cat": "T-34 Model 1940",
+   "files": 2,
+   "subs": 3
+  }
+ ],
+ "t34_85": [
+  {
+   "cat": "T-34-85 tanks",
+   "files": 14,
+   "subs": 9
+  },
+  {
+   "cat": "T-34-85 Model 1944",
+   "files": 1,
+   "subs": 5
+  }
+ ],
+ "kv1_kv1s": [
+  {
+   "cat": "KV-1S",
+   "files": 13,
+   "subs": 4
+  }
+ ],
+ "type99_99": [
+  {
+   "cat": "Type 99 tanks",
+   "files": 11,
+   "subs": 3
+  }
+ ],
+ "type99_99a": [
+  {
+   "cat": "Type 99A tanks",
+   "files": 8,
+   "subs": 0
+  }
+ ],
+ "type59_59": [
+  {
+   "cat": "Type 59 tanks",
+   "files": 10,
+   "subs": 8
+  }
+ ],
+ "type59_69": [
+  {
+   "cat": "Type 69 tanks",
+   "files": 7,
+   "subs": 5
+  }
+ ],
+ "type59_79": [
+  {
+   "cat": "Type 79 tanks",
+   "files": 2,
+   "subs": 0
+  }
+ ],
+ "type59_59d": [
+  {
+   "cat": "Type 59D tanks",
+   "files": 2,
+   "subs": 0
+  }
+ ],
+ "k1_k1": [
+  {
+   "cat": "K1",
+   "files": 8,
+   "subs": 0
+  }
+ ],
+ "k1_k1a1": [
+  {
+   "cat": "K1A1 tanks",
+   "files": 10,
+   "subs": 1
+  }
+ ],
+ "k1_k1a2": [
+  {
+   "cat": "K1A2 tanks",
+   "files": 12,
+   "subs": 0
+  }
+ ],
+ "amx30_amx30": [
+  {
+   "cat": "AMX-30 tanks",
+   "files": 38,
+   "subs": 10
+  }
+ ],
+ "amx30_b2": []
+}
