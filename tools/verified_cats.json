@@ -575,6 +575,11 @@
  ],
  "t90_early": [
   {
+   "cat": "T-90 mod. 1992",
+   "files": 6,
+   "subs": 2
+  },
+  {
    "cat": "T-90 tanks",
    "files": 15,
    "subs": 18
@@ -610,7 +615,18 @@
  ],
  "t90_sm": [],
  "t90_bhishma": [],
- "m1_m1": [],
+ "m1_m1": [
+  {
+   "cat": "M1 Abrams with 105mm gun",
+   "files": 20,
+   "subs": 2
+  },
+  {
+   "cat": "M1 Abrams tanks",
+   "files": 137,
+   "subs": 14
+  }
+ ],
  "m1_m1ip": [],
  "m1_m1a1": [
   {
@@ -628,8 +644,20 @@
   }
  ],
  "m1_m1a2sep": [],
- "m1_m1a2sepv2": [],
- "m1_m1a2sepv3": [],
+ "m1_m1a2sepv2": [
+  {
+   "cat": "M1A2 SEP V2 Abrams with CROWS II in United States service",
+   "files": 270,
+   "subs": 0
+  }
+ ],
+ "m1_m1a2sepv3": [
+  {
+   "cat": "M1A2 SEP V3 Abrams in United States service",
+   "files": 63,
+   "subs": 0
+  }
+ ],
  "leopard2_a4": [
   {
    "cat": "Leopard 2A4",
@@ -985,7 +1013,13 @@
    "subs": 11
   }
  ],
- "m4_a3_76w": [],
+ "m4_a3_76w": [
+  {
+   "cat": "M4A3(76) Sherman",
+   "files": 3,
+   "subs": 3
+  }
+ ],
  "m4_a3e2": [
   {
    "cat": "M4A3E2 tanks",
@@ -1187,5 +1221,176 @@
    "subs": 10
   }
  ],
- "amx30_b2": []
+ "amx30_b2": [],
+ "t72_b1": [
+  {
+   "cat": "T-72B1",
+   "files": 54,
+   "subs": 1
+  }
+ ],
+ "t72_b1ms": [
+  {
+   "cat": "T-72B1MS",
+   "files": 12,
+   "subs": 1
+  }
+ ],
+ "t72_b_1989": [
+  {
+   "cat": "T-72B mod. 1989",
+   "files": 15,
+   "subs": 1
+  }
+ ],
+ "t72_b3_2011": [
+  {
+   "cat": "T-72B3 mod. 2011",
+   "files": 290,
+   "subs": 3
+  }
+ ],
+ "t72_b3_2014": [
+  {
+   "cat": "T-72B3 mod. 2014",
+   "files": 61,
+   "subs": 0
+  }
+ ],
+ "t72_b3_2016": [
+  {
+   "cat": "T-72B3 mod. 2016",
+   "files": 174,
+   "subs": 0
+  }
+ ],
+ "t72_m4cz": [
+  {
+   "cat": "T-72M4 CZ",
+   "files": 109,
+   "subs": 2
+  }
+ ],
+ "t72_m2": [
+  {
+   "cat": "T-72M2",
+   "files": 11,
+   "subs": 0
+  }
+ ],
+ "m1_xm1": [
+  {
+   "cat": "XM1 Abrams",
+   "files": 0,
+   "subs": 3
+  }
+ ],
+ "t80_uk": [
+  {
+   "cat": "T-80UK",
+   "files": 23,
+   "subs": 0
+  }
+ ],
+ "t64_bm2": [
+  {
+   "cat": "T-64BM2",
+   "files": 12,
+   "subs": 0
+  }
+ ],
+ "t54_one": [
+  {
+   "cat": "T-54-1",
+   "files": 5,
+   "subs": 2
+  }
+ ],
+ "t54_two": [
+  {
+   "cat": "T-54-2",
+   "files": 8,
+   "subs": 4
+  }
+ ],
+ "t54_m": [
+  {
+   "cat": "T-54M",
+   "files": 5,
+   "subs": 0
+  }
+ ],
+ "t54_tiran4": [
+  {
+   "cat": "Tiran-4",
+   "files": 16,
+   "subs": 3
+  },
+  {
+   "cat": "Tiran-4Sh",
+   "files": 16,
+   "subs": 0
+  }
+ ],
+ "t55_am2": [
+  {
+   "cat": "T-55AM2",
+   "files": 14,
+   "subs": 5
+  }
+ ],
+ "t55_amv": [
+  {
+   "cat": "T-55AMV",
+   "files": 27,
+   "subs": 0
+  }
+ ],
+ "t55_ad": [
+  {
+   "cat": "T-55AD",
+   "files": 6,
+   "subs": 0
+  }
+ ],
+ "t55_tiran5": [
+  {
+   "cat": "Tiran-5",
+   "files": 5,
+   "subs": 1
+  },
+  {
+   "cat": "Tiran-5Sh",
+   "files": 3,
+   "subs": 2
+  }
+ ],
+ "leopard1_a2": [
+  {
+   "cat": "Leopard 1A2",
+   "files": 2,
+   "subs": 1
+  }
+ ],
+ "centurion_mk8": [
+  {
+   "cat": "Centurion Mk 8",
+   "files": 5,
+   "subs": 0
+  }
+ ],
+ "m4_a6": [
+  {
+   "cat": "M4A6 Sherman",
+   "files": 1,
+   "subs": 0
+  }
+ ],
+ "m4_composite": [
+  {
+   "cat": "M4 Composite",
+   "files": 2,
+   "subs": 4
+  }
+ ]
 }
