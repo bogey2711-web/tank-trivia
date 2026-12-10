@@ -42,7 +42,9 @@
     let infos2 = (await catInfo(found)).filter(i => i.files + i.subs > 2);
     infos2 = infos2.filter(i => !BAD_SUB.test(i.title) && i.title.toLowerCase().replace(/[^a-z0-9]/g, "").includes(key.slice(0, Math.max(3, Math.min(key.length, 6)))));
     if (!infos2.length) return null;
-    return infos2.sort((a, b) => (b.files + 3 * b.subs) - (a.files + 3 * a.subs))[0].title;
+    const norm = t => t.toLowerCase().replace(/[^a-z0-9]/g, "");
+    const score = i => (b => (norm(i.title).endsWith(key) ? 1000 : 0) + i.files + 3 * i.subs)(0);
+    return infos2.sort((a, b) => score(b) - score(a))[0].title;
   }
 
   function usable(title, ii) {

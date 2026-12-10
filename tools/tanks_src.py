@@ -24,28 +24,28 @@ def T(id, name, aliases, country, eras, groups, cats, tell, turret=True):
 
 # ----------------------------------------------------------------- WWII
 T("panzer1", "Panzer I", ["Pz I", "PzKpfw I", "Panzerkampfwagen I", "Panzer 1", "Pz.Kpfw. I"],
-  "Germany", "W", "axis", ["Panzer I"],
+  "Germany", "W", "axis", ["Panzerkampfwagen I", "Panzer I"],
   "Tiny two-man tank armed only with machine guns; no cannon.")
 T("panzer2", "Panzer II", ["Pz II", "PzKpfw II", "Panzerkampfwagen II", "Panzer 2", "Pz.Kpfw. II"],
-  "Germany", "W", "axis", ["Panzer II"],
+  "Germany", "W", "axis", ["Panzerkampfwagen II", "Panzer II"],
   "Light tank with a 20 mm autocannon and a small turret; thin, boxy hull.")
 T("panzer3", "Panzer III", ["Pz III", "PzKpfw III", "Panzerkampfwagen III", "Panzer 3", "Pz.Kpfw. III"],
-  "Germany", "W", "axis", ["Panzer III"],
+  "Germany", "W", "axis", ["Panzerkampfwagen III", "Panzer III"],
   "Boxy medium tank with six large road wheels - Panzer IV has eight small ones.")
 T("panzer4", "Panzer IV", ["Pz IV", "PzKpfw IV", "Panzerkampfwagen IV", "Panzer 4", "Pz.Kpfw. IV", "Panzer IV Ausf H"],
-  "Germany", "W", "axis", ["Panzer IV"],
+  "Germany", "W", "axis", ["Panzerkampfwagen IV", "Panzer IV"],
   "Eight small road wheels in paired bogies; later models add side skirts and a long 75 mm gun.")
 T("pz38t", "Panzer 38(t)", ["Pz 38t", "Pz.Kpfw. 38(t)", "LT vz. 38", "LT-38", "Skoda 38t", "Panzer 38t", "PzKpfw 38(t)"],
-  "Czechoslovakia / Germany", "W", "axis", ["Panzer 38(t)", "LT vz. 38"],
+  "Czechoslovakia / Germany", "W", "axis", ["Panzerkampfwagen 38(t)", "Panzer 38(t)", "LT vz. 38"],
   "Small Czech-built tank with four large road wheels and a riveted hull.")
 T("panther", "Panther", ["Panzer V", "Pz V", "PzKpfw V", "Panzerkampfwagen V", "Sd.Kfz. 171", "Panther tank", "Panzer 5"],
-  "Germany", "W", "axis", ["Panther tank", "Panzer V Panther"],
+  "Germany", "W", "axis", ["Panzerkampfwagen V Panther", "Panzerkampfwagen V", "Panther tank", "Panzer V Panther"],
   "Sloped armour, long 75 mm gun, overlapping road wheels and a rounded mantlet.")
 T("tiger1", "Tiger I", ["Tiger", "Tiger 1", "Panzer VI", "Pz VI", "PzKpfw VI", "Tiger E", "Tiger Ausf E", "Pz.Kpfw. VI Tiger"],
-  "Germany", "W", "axis", ["Tiger I"],
+  "Germany", "W", "axis", ["Panzerkampfwagen VI Tiger I", "Tiger I"],
   "Slab-sided box hull and turret, near-vertical armour, 88 mm gun, overlapping wheels.")
 T("tiger2", "Tiger II", ["King Tiger", "Konigstiger", "Königstiger", "Royal Tiger", "Tiger B", "Tiger 2", "Panzer VI Ausf B", "Kingtiger"],
-  "Germany", "W", "axis", ["Tiger II"],
+  "Germany", "W", "axis", ["Panzerkampfwagen VI Tiger II", "Tiger II"],
   "Panther-style sloped hull with a huge, very long 88 mm gun and a big turret.")
 T("t26", "T-26", ["T26", "T-26 tank"],
   "USSR", "W", "east", ["T-26"],
@@ -54,7 +54,7 @@ T("bt7", "BT-7", ["BT7", "BT-5", "BT 7", "BT tank"],
   "USSR", "W", "east", ["BT-7", "BT-5"],
   "Fast Christie-suspension tank: big road wheels, no return rollers, small turret.")
 T("t34", "T-34", ["T34", "T-34/76", "T-34/85", "T-34-76", "T-34-85", "T34/85", "T34/76", "T 34"],
-  "USSR", "WC", "east", ["T-34-85", "T-34-76", "T-34"],
+  "USSR", "WC", "east", ["T-34 tanks", "T-34-85", "T-34-76", "T-34"],
   "Sloped hull, five large road wheels with no return rollers; /85 has a larger turret.")
 T("kv1", "KV-1", ["KV1", "Kliment Voroshilov", "KV 1", "KV-1S"],
   "USSR", "W", "east", ["KV-1"],

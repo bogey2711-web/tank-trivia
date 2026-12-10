@@ -18,6 +18,7 @@
     "axis"
    ],
    "cats": [
+    "Panzerkampfwagen I",
     "Panzer I"
    ],
    "tell": "Tiny two-man tank armed only with machine guns; no cannon.",
@@ -42,6 +43,7 @@
     "axis"
    ],
    "cats": [
+    "Panzerkampfwagen II",
     "Panzer II"
    ],
    "tell": "Light tank with a 20 mm autocannon and a small turret; thin, boxy hull.",
@@ -66,6 +68,7 @@
     "axis"
    ],
    "cats": [
+    "Panzerkampfwagen III",
     "Panzer III"
    ],
    "tell": "Boxy medium tank with six large road wheels - Panzer IV has eight small ones.",
@@ -91,6 +94,7 @@
     "axis"
    ],
    "cats": [
+    "Panzerkampfwagen IV",
     "Panzer IV"
    ],
    "tell": "Eight small road wheels in paired bogies; later models add side skirts and a long 75 mm gun.",
@@ -117,6 +121,7 @@
     "axis"
    ],
    "cats": [
+    "Panzerkampfwagen 38(t)",
     "Panzer 38(t)",
     "LT vz. 38"
    ],
@@ -144,6 +149,8 @@
     "axis"
    ],
    "cats": [
+    "Panzerkampfwagen V Panther",
+    "Panzerkampfwagen V",
     "Panther tank",
     "Panzer V Panther"
    ],
@@ -172,6 +179,7 @@
     "axis"
    ],
    "cats": [
+    "Panzerkampfwagen VI Tiger I",
     "Tiger I"
    ],
    "tell": "Slab-sided box hull and turret, near-vertical armour, 88 mm gun, overlapping wheels.",
@@ -199,6 +207,7 @@
     "axis"
    ],
    "cats": [
+    "Panzerkampfwagen VI Tiger II",
     "Tiger II"
    ],
    "tell": "Panther-style sloped hull with a huge, very long 88 mm gun and a big turret.",
@@ -272,6 +281,7 @@
     "east"
    ],
    "cats": [
+    "T-34 tanks",
     "T-34-85",
     "T-34-76",
     "T-34"
