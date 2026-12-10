@@ -44,16 +44,18 @@
   let game = null;
 
   /* ------------------------------------------------------------------ boot */
-  Promise.all([fetch("data/vehicles.json").then(r => r.json()), fetch("data/images.json").then(r => r.json())])
-    .then(([v, im]) => {
-      DATA = v; IMAGES = im;
-      DATA.vehicles = DATA.vehicles.filter(t => (IMAGES[t.id] || []).length >= MIN_IMAGES);
+  const optional = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+  Promise.all([fetch("data/tanks.json").then(r => r.json()), optional("data/images.json")])
+    .then(([roster, im]) => {
+      DATA = { vehicles: roster.tanks, lookalikes: roster.lookalikes };
+      IMAGES = im || {};
       DATA.vehicles.forEach(t => BYID[t.id] = t);
       INDEX = Matcher.buildIndex(DATA.vehicles);
       DATA.lookalikes = DATA.lookalikes.map(l => ({ ...l, members: l.members.filter(m => BYID[m]) })).filter(l => l.members.length >= 2);
       buildMenu();
     })
     .catch(err => { $("#screen-menu").prepend(el("p", { class: "muted" }, "Could not load data: " + err)); });
+  const isStatic = v => (IMAGES[v.id] || []).length >= MIN_IMAGES;
 
   /* ------------------------------------------------------------------ screens */
   function show(name) {
@@ -144,18 +146,23 @@
     }
     return vs;
   }
+  const LIVE_PARTS = ["turret", "hull"]; // parts we can crop on untagged (live) photos
   function poolFor() {
     const parts = cfg.view === "part" ? (cfg.part === "any" ? PARTS.slice(1).map(p => p[0]) : [cfg.part]) : [null];
     const pool = [];
     for (const v of filteredVehicles()) {
-      const imgs = usableImages(v, parts);
-      if (imgs.length >= 1) pool.push({ v, imgs });
+      if (isStatic(v)) {
+        const imgs = usableImages(v, parts);
+        if (imgs.length >= 1) pool.push({ v, imgs, parts });
+      } else if (parts[0] === null || parts.some(p => LIVE_PARTS.includes(p))) {
+        pool.push({ v, imgs: null, parts }); // photos fetched live when first needed
+      }
     }
     return pool;
   }
-  function usableImages(v, parts) {
+  function usableImages(v, parts, list) {
     const out = [];
-    (IMAGES[v.id] || []).forEach(im => {
+    (list || IMAGES[v.id] || []).forEach(im => {
       if (flags[im.k]) return;
       for (const p of parts) {
         if (p === null) { out.push({ im, part: null }); break; }
@@ -169,8 +176,8 @@
   function updatePool() {
     if (!DATA) return;
     const pool = poolFor();
-    const n = pool.length, m = pool.reduce((a, p) => a + p.imgs.length, 0);
-    $("#pool-info").textContent = n ? `${n} vehicle${n === 1 ? "" : "s"}, ${m} photo${cfg.view === "part" ? " crops" : "s"} in play` : "Nothing matches these settings - widen a filter.";
+    const n = pool.length, live = pool.filter(p => !p.imgs).length;
+    $("#pool-info").textContent = n ? `${n} vehicle${n === 1 ? "" : "s"} in play` + (live ? " - photos load live from Wikimedia as you play" : "") : "Nothing matches these settings - widen a filter.";
     $("#btn-start").disabled = n < 2;
     if (n === 1) $("#pool-info").textContent += " (need at least 2 vehicles)";
   }
@@ -186,7 +193,11 @@
     /* im: {v: view s|f|r|fq|rq, d: L|R (the way the front points), b:[x0,y0,x1,y1] body without barrel, tb: turret box|null, m: muzzle tip x|null} */
     function crop(im, part, veh) {
       const v = im.v, b = im.b, tb = im.tb, d = im.d;
-      if (!b || !v) return null;
+      if (!b || !v) { // untagged (live) photo: rough presets assuming the vehicle fills the frame
+        if (part === "turret") return veh.turret === false ? null : [0.22, 0.08, 0.78, 0.58];
+        if (part === "hull") return [0.02, 0.42, 0.98, 0.98];
+        return null;
+      }
       const bw = b[2] - b[0], bh = b[3] - b[1];
       const hasT = !!tb && veh.turret !== false;
       switch (part) {
@@ -254,27 +265,37 @@
     const acc = r.length ? r.reduce((a, b) => a + b, 0) / r.length : 0.5;
     return 0.6 + 3 * (1 - acc);
   }
-  function pickQuestion() {
-    const pool = game.pool;
-    const recent = game.recent;
-    let cands = pool.filter(p => !recent.includes(p.v.id));
-    if (cands.length < 1) cands = pool;
-    let tot = cands.reduce((a, p) => a + weight(p.v), 0), r = Math.random() * tot, chosen = cands[0];
-    for (const p of cands) { r -= weight(p.v); if (r <= 0) { chosen = p; break; } }
-    // images: prefer least-seen (per image & part)
-    const seenKey = c => c.im.k + (c.part ? "|" + c.part : "");
-    const live = chosen.imgs.filter(c => !flags[c.im.k] && !(c.part && flags[c.im.k + "|" + c.part]));
-    const list = live.length ? live : chosen.imgs;
-    const min = Math.min(...list.map(c => imgSeen[seenKey(c)] || 0));
-    const low = list.filter(c => (imgSeen[seenKey(c)] || 0) === min);
-    const c = low[Math.floor(Math.random() * low.length)];
-    recent.push(chosen.v.id);
-    while (recent.length > Math.min(3, pool.length - 1)) recent.shift();
-    return { v: chosen.v, im: c.im, part: c.part, crop: c.crop, key: seenKey(c) };
+  async function pickQuestion() {
+    for (;;) {
+      const pool = game.pool;
+      if (pool.length < 1) throw new Error("no vehicles left");
+      const recent = game.recent;
+      let cands = pool.filter(p => !recent.includes(p.v.id));
+      if (cands.length < 1) cands = pool;
+      let tot = cands.reduce((a, p) => a + weight(p.v), 0), r = Math.random() * tot, chosen = cands[0];
+      for (const p of cands) { r -= weight(p.v); if (r <= 0) { chosen = p; break; } }
+      if (!chosen.imgs) { // fetch this vehicle's photos from Wikimedia now
+        const list = await Live.photos(chosen.v);
+        chosen.imgs = usableImages(chosen.v, chosen.parts, list);
+        if (chosen.imgs.length < MIN_IMAGES && chosen.parts[0] === null || chosen.imgs.length < 1) {
+          game.pool = game.pool.filter(p => p !== chosen); // not enough photos: drop it from this game
+          continue;
+        }
+      }
+      const seenKey = c => c.im.k + (c.part ? "|" + c.part : "");
+      const live = chosen.imgs.filter(c => !flags[c.im.k] && !(c.part && flags[c.im.k + "|" + c.part]));
+      const list = live.length ? live : chosen.imgs;
+      const min = Math.min(...list.map(c => imgSeen[seenKey(c)] || 0));
+      const low = list.filter(c => (imgSeen[seenKey(c)] || 0) === min);
+      const c = low[Math.floor(Math.random() * low.length)];
+      recent.push(chosen.v.id);
+      while (recent.length > Math.min(3, pool.length - 1)) recent.shift();
+      return { v: chosen.v, im: c.im, part: c.part, crop: c.crop, key: seenKey(c) };
+    }
   }
-  function prepare() {
-    const q = pickQuestion();
-    q.promise = loadImage(imgUrl(q.im, q.part)).catch(() => loadImage(q.im.u)); // fall back to the 960 thumb
+  async function prepare() {
+    const q = await pickQuestion();
+    q.img = await loadImage(imgUrl(q.im, q.part)).catch(() => loadImage(q.im.u));
     return q;
   }
 
@@ -301,25 +322,27 @@
     game.round++; game.state = "loading"; game.hinted = 0;
     $("#feedback").classList.add("hidden"); $("#hint").textContent = "";
     const inp = $("#answer"); inp.value = ""; inp.readOnly = false;
-    $("#btn-submit").textContent = "Guess";
+    $("#btn-submit").textContent = "Guess"; $("#btn-submit").classList.remove("hidden");
     $("#btn-hint").classList.toggle("hidden", !cfg.hints);
     $("#btn-skip").classList.remove("hidden");
     updateHud();
-    const q = game.next || prepare(); game.next = null; game.q = q;
+    const token = game; const pq = game.next || prepare(); game.next = null; game.q = null;
     $("#spinner").classList.remove("hidden"); $("#stage-badge").textContent = "";
-    let img;
-    try { img = await q.promise; } catch (e) {
-      $("#spinner").textContent = "Photo failed to load - skipping";
-      game.round--; setTimeout(() => { $("#spinner").textContent = "loading photo..."; nextQuestion(); }, 800); return;
+    let q;
+    try { q = await pq; } catch (e) {
+      if (game !== token) return;
+      if (e && e.message === "no vehicles left") { game.round--; alert("Not enough photos could be loaded for these settings. Try widening the filters."); return endGame(); }
+      $("#spinner").textContent = "Couldn't load a photo (check your connection) - retrying";
+      game.round--; setTimeout(() => { $("#spinner").textContent = "loading photo..."; if (game === token) nextQuestion(); }, 1500); return;
     }
-    if (game.q !== q) return;
-    q.img = img; $("#spinner").classList.add("hidden");
+    if (game !== token) return;
+    game.q = q; $("#spinner").classList.add("hidden");
     drawQuestion(q, false);
     $("#stage-badge").textContent = q.part ? "Focus: " + PARTS.find(p => p[0] === q.part)[1] : "";
     game.state = "asking"; inp.focus();
     imgSeen[q.key] = (imgSeen[q.key] || 0) + 1; store.set("imgseen", imgSeen);
     // preload the next one while the player thinks
-    if (!cfg.len || game.round < cfg.len) { game.next = prepare(); game.next.promise.catch(() => {}); }
+    if (!cfg.len || game.round < cfg.len) { game.next = prepare(); game.next.catch(() => { game && (game.next = null); }); }
   }
 
   function drawQuestion(q, reveal) {
@@ -414,7 +437,7 @@
     $("#fb-credit").textContent = "";
     $("#fb-credit").append("Photo: ", el("a", { href: im.p, target: "_blank", rel: "noopener" }, (im.a || "Unknown") + " · " + im.l + " · Wikimedia Commons"));
     $("#btn-flag").disabled = false; $("#btn-flag").textContent = q.part ? "Flag bad crop / photo" : "Flag bad photo";
-    $("#btn-submit").textContent = "Next →";
+    $("#btn-submit").classList.add("hidden");
     $("#btn-hint").classList.add("hidden"); $("#btn-skip").classList.add("hidden");
     $("#answer").readOnly = true;
     $("#hint").textContent = "";
@@ -422,6 +445,7 @@
     updateHud();
     $("#btn-next").textContent = cfg.len && game.round >= cfg.len ? "See results" : "Next →";
     $("#btn-next").focus({ preventScroll: true });
+    fb.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
 
   function endGame() {
