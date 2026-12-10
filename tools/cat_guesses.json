@@ -1,0 +1,1888 @@
+{
+ "panzer1": [
+  "Panzerkampfwagen I",
+  "Panzer I",
+  "Panzer I (tank)",
+  "Panzer I tank",
+  "Panzer I tanks"
+ ],
+ "panzer2": [
+  "Panzerkampfwagen II",
+  "Panzer II",
+  "Panzer II (tank)",
+  "Panzer II tank",
+  "Panzer II tanks"
+ ],
+ "panzer3": [
+  "Panzerkampfwagen III",
+  "Panzer III",
+  "Panzer III (tank)",
+  "Panzer III tank",
+  "Panzer III tanks"
+ ],
+ "panzer4": [
+  "Panzerkampfwagen IV",
+  "Panzer IV",
+  "Panzer IV (tank)",
+  "Panzer IV tank",
+  "Panzer IV tanks"
+ ],
+ "pz38t": [
+  "Panzerkampfwagen 38(t)",
+  "Panzer 38(t)",
+  "LT vz. 38",
+  "Panzer 38(t) (tank)",
+  "Panzer 38(t) tank",
+  "Panzer 38(t) tanks"
+ ],
+ "panther": [
+  "Panzerkampfwagen V Panther",
+  "Panzerkampfwagen V",
+  "Panther tank",
+  "Panzer V Panther",
+  "Panther",
+  "Panther (tank)",
+  "Panther tanks"
+ ],
+ "tiger1": [
+  "Panzerkampfwagen VI Tiger I",
+  "Tiger I",
+  "Tiger I (tank)",
+  "Tiger I tank",
+  "Tiger I tanks"
+ ],
+ "tiger2": [
+  "Panzerkampfwagen VI Tiger II",
+  "Tiger II",
+  "Tiger II (tank)",
+  "Tiger II tank",
+  "Tiger II tanks"
+ ],
+ "t26": [
+  "T-26",
+  "T-26 (tank)",
+  "T-26 tank",
+  "T-26 tanks"
+ ],
+ "bt7": [
+  "BT-7",
+  "BT-5",
+  "BT-7 (tank)",
+  "BT-7 tank",
+  "BT-7 tanks"
+ ],
+ "t34": [
+  "T-34 tanks",
+  "T-34-85",
+  "T-34-76",
+  "T-34",
+  "T-34 (tank)",
+  "T-34 tank"
+ ],
+ "kv1": [
+  "KV-1",
+  "KV-1 (tank)",
+  "KV-1 tank",
+  "KV-1 tanks"
+ ],
+ "kv2": [
+  "KV-2",
+  "KV-2 (tank)",
+  "KV-2 tank",
+  "KV-2 tanks"
+ ],
+ "is2": [
+  "IS-2",
+  "IS-2 (tank)",
+  "IS-2 tank",
+  "IS-2 tanks"
+ ],
+ "m4": [
+  "M4 Sherman",
+  "M4 Sherman by variant",
+  "M4 Sherman (tank)",
+  "M4 Sherman tank",
+  "M4 Sherman tanks"
+ ],
+ "m26": [
+  "M26 Pershing",
+  "M26 Pershing (tank)",
+  "M26 Pershing tank",
+  "M26 Pershing tanks"
+ ],
+ "m3lee": [
+  "M3 Lee",
+  "M3 Medium Tank",
+  "M3 Lee (tank)",
+  "M3 Lee tank",
+  "M3 Lee tanks"
+ ],
+ "m3stuart": [
+  "M3 Stuart",
+  "M3 Light Tank",
+  "M5 Stuart",
+  "M3 Stuart (tank)",
+  "M3 Stuart tank",
+  "M3 Stuart tanks"
+ ],
+ "m24": [
+  "M24 Chaffee",
+  "M24 Chaffee (tank)",
+  "M24 Chaffee tank",
+  "M24 Chaffee tanks"
+ ],
+ "churchill": [
+  "Churchill tank",
+  "Churchill Tank",
+  "Churchill",
+  "Churchill (tank)",
+  "Churchill tanks"
+ ],
+ "cromwell": [
+  "Cromwell tank",
+  "Cromwell Tank",
+  "Cromwell (tank)",
+  "Cromwell",
+  "Cromwell tanks"
+ ],
+ "comet": [
+  "Comet tank",
+  "Comet (tank)",
+  "Comet Tank",
+  "Comet",
+  "Comet tanks"
+ ],
+ "matilda": [
+  "Matilda II",
+  "Matilda Tank",
+  "Matilda II (tank)",
+  "Matilda II tank",
+  "Matilda II tanks"
+ ],
+ "valentine": [
+  "Valentine tank",
+  "Valentine Tank",
+  "Valentine",
+  "Valentine (tank)",
+  "Valentine tanks"
+ ],
+ "crusader": [
+  "Crusader tank",
+  "Crusader Tank",
+  "Crusader (tank)",
+  "Crusader",
+  "Crusader tanks"
+ ],
+ "charb1": [
+  "Char B1",
+  "Char B1 bis",
+  "Char B1 (tank)",
+  "Char B1 tank",
+  "Char B1 tanks"
+ ],
+ "s35": [
+  "SOMUA S35",
+  "Somua S35",
+  "SOMUA S35 (tank)",
+  "SOMUA S35 tank",
+  "SOMUA S35 tanks"
+ ],
+ "chiha": [
+  "Type 97 Chi-Ha",
+  "Type 97 Chi-Ha (tank)",
+  "Type 97 Chi-Ha tank",
+  "Type 97 Chi-Ha tanks"
+ ],
+ "hago": [
+  "Type 95 Ha-Go",
+  "Type 95 Ha-Go (tank)",
+  "Type 95 Ha-Go tank",
+  "Type 95 Ha-Go tanks"
+ ],
+ "m41": [
+  "M41 Walker Bulldog",
+  "M41 Walker Bulldog (tank)",
+  "M41 Walker Bulldog tank",
+  "M41 Walker Bulldog tanks"
+ ],
+ "m47": [
+  "M47 Patton",
+  "M47 Patton (tank)",
+  "M47 Patton tank",
+  "M47 Patton tanks"
+ ],
+ "m48": [
+  "M48 Patton",
+  "M48 Patton (tank)",
+  "M48 Patton tank",
+  "M48 Patton tanks"
+ ],
+ "m60": [
+  "M60 Patton",
+  "M60 Patton (tank)",
+  "M60 Patton tank",
+  "M60 Patton tanks"
+ ],
+ "m551": [
+  "M551 Sheridan",
+  "M551 Sheridan (tank)",
+  "M551 Sheridan tank",
+  "M551 Sheridan tanks"
+ ],
+ "t54": [
+  "T-54",
+  "T-54 (tank)",
+  "T-54 tank",
+  "T-54 tanks"
+ ],
+ "t55": [
+  "T-55",
+  "T-55 (tank)",
+  "T-55 tank",
+  "T-55 tanks"
+ ],
+ "t62": [
+  "T-62",
+  "T-62 (tank)",
+  "T-62 tank",
+  "T-62 tanks"
+ ],
+ "t64": [
+  "T-64",
+  "T-64 (tank)",
+  "T-64 tank",
+  "T-64 tanks"
+ ],
+ "t72": [
+  "T-72",
+  "T-72 (tank)",
+  "T-72 tank",
+  "T-72 tanks"
+ ],
+ "t80": [
+  "T-80",
+  "T-80 (tank)",
+  "T-80 tank",
+  "T-80 tanks"
+ ],
+ "is3": [
+  "IS-3",
+  "IS-3 (tank)",
+  "IS-3 tank",
+  "IS-3 tanks"
+ ],
+ "t10": [
+  "T-10",
+  "T-10 (tank)",
+  "T-10 tank",
+  "T-10 tanks"
+ ],
+ "pt76": [
+  "PT-76",
+  "PT-76 (tank)",
+  "PT-76 tank",
+  "PT-76 tanks"
+ ],
+ "type59": [
+  "Type 59 tank",
+  "Type 59",
+  "Type 59 (tank)",
+  "Type 59 tanks"
+ ],
+ "centurion": [
+  "Centurion tank",
+  "Centurion Tank",
+  "Centurion",
+  "Centurion (tank)",
+  "Centurion tanks"
+ ],
+ "chieftain": [
+  "Chieftain tank",
+  "Chieftain Tank",
+  "Chieftain (tank)",
+  "Chieftain",
+  "Chieftain tanks"
+ ],
+ "conqueror": [
+  "Conqueror tank",
+  "Conqueror Tank",
+  "FV214 Conqueror",
+  "Conqueror",
+  "Conqueror (tank)",
+  "Conqueror tanks"
+ ],
+ "challenger1": [
+  "Challenger 1",
+  "Challenger 1 tank",
+  "Challenger 1 (tank)",
+  "Challenger 1 tanks"
+ ],
+ "leopard1": [
+  "Leopard 1",
+  "Leopard 1 (tank)",
+  "Leopard 1 tank",
+  "Leopard 1 tanks"
+ ],
+ "leopard2": [
+  "Leopard 2",
+  "Leopard 2 (tank)",
+  "Leopard 2 tank",
+  "Leopard 2 tanks"
+ ],
+ "amx30": [
+  "AMX-30",
+  "AMX-30 (tank)",
+  "AMX-30 tank",
+  "AMX-30 tanks"
+ ],
+ "amx13": [
+  "AMX-13",
+  "AMX-13 (tank)",
+  "AMX-13 tank",
+  "AMX-13 tanks"
+ ],
+ "strv103": [
+  "Strv 103",
+  "Stridsvagn 103",
+  "Strv 103 (tank)",
+  "Strv 103 tank",
+  "Strv 103 tanks"
+ ],
+ "merkava": [
+  "Merkava",
+  "Merkava (tank)",
+  "Merkava tank",
+  "Merkava tanks"
+ ],
+ "m1": [
+  "M1 Abrams",
+  "M1A1 Abrams",
+  "M1A2 Abrams",
+  "M1 Abrams (tank)",
+  "M1 Abrams tank",
+  "M1 Abrams tanks"
+ ],
+ "type61": [
+  "Type 61",
+  "Type 61 (tank)",
+  "Type 61 tank",
+  "Type 61 tanks"
+ ],
+ "type74": [
+  "Type 74",
+  "Type 74 (tank)",
+  "Type 74 tank",
+  "Type 74 tanks"
+ ],
+ "challenger2": [
+  "Challenger 2",
+  "Challenger 2 tank",
+  "Challenger 2 (tank)",
+  "Challenger 2 tanks"
+ ],
+ "leclerc": [
+  "Leclerc",
+  "AMX-56 Leclerc",
+  "Leclerc (tank)",
+  "Leclerc tank",
+  "Leclerc tanks"
+ ],
+ "t90": [
+  "T-90",
+  "T-90 (tank)",
+  "T-90 tank",
+  "T-90 tanks"
+ ],
+ "t14": [
+  "T-14 Armata",
+  "T-14",
+  "T-14 Armata (tank)",
+  "T-14 Armata tank",
+  "T-14 Armata tanks"
+ ],
+ "k1": [
+  "K1 (tank)",
+  "K1 88-Tank",
+  "K1A1",
+  "K1",
+  "K1 tank",
+  "K1 tanks"
+ ],
+ "k2": [
+  "K2 Black Panther",
+  "K2 tank",
+  "K2 Black Panther (tank)",
+  "K2 Black Panther tank",
+  "K2 Black Panther tanks"
+ ],
+ "type10": [
+  "Type 10 (tank)",
+  "Type 10",
+  "Type 10 tank",
+  "Type 10 tanks"
+ ],
+ "type90": [
+  "Type 90",
+  "Type 90 (tank)",
+  "Type 90 tank",
+  "Type 90 tanks"
+ ],
+ "type99": [
+  "Type 99",
+  "ZTZ-99",
+  "Type 99 (tank)",
+  "Type 99 tank",
+  "Type 99 tanks"
+ ],
+ "type96": [
+  "Type 96",
+  "ZTZ-96",
+  "Type 96 (tank)",
+  "Type 96 tank",
+  "Type 96 tanks"
+ ],
+ "type15": [
+  "Type 15 tank",
+  "ZTQ-15",
+  "Type 15",
+  "Type 15 (tank)",
+  "Type 15 tanks"
+ ],
+ "vt4": [
+  "VT-4",
+  "MBT-3000",
+  "VT-4 (tank)",
+  "VT-4 tank",
+  "VT-4 tanks"
+ ],
+ "ariete": [
+  "C1 Ariete",
+  "Ariete",
+  "C1 Ariete (tank)",
+  "C1 Ariete tank",
+  "C1 Ariete tanks"
+ ],
+ "arjun": [
+  "Arjun tank",
+  "Arjun (tank)",
+  "Arjun MBT",
+  "Arjun",
+  "Arjun tanks"
+ ],
+ "altay": [
+  "Altay (tank)",
+  "Altay tank",
+  "Altay",
+  "Altay tanks"
+ ],
+ "oplot": [
+  "T-84 Oplot",
+  "T-84",
+  "Oplot-M",
+  "T-84 Oplot (tank)",
+  "T-84 Oplot tank",
+  "T-84 Oplot tanks"
+ ],
+ "alkhalid": [
+  "Al-Khalid",
+  "MBT-2000",
+  "Al-Khalid tank",
+  "Al-Khalid (tank)",
+  "Al-Khalid tanks"
+ ],
+ "pt91": [
+  "PT-91 Twardy",
+  "PT-91",
+  "PT-91 Twardy (tank)",
+  "PT-91 Twardy tank",
+  "PT-91 Twardy tanks"
+ ],
+ "t72_ural": [
+  "T-72 Ural",
+  "T-72 (Ural)",
+  "T-72 Ural tank",
+  "T-72 Ural tanks",
+  "T-72 Ural (tank)",
+  "T-72",
+  "T-72 tank",
+  "T-72 tanks",
+  "T-72 (tank)",
+  "T72",
+  "T72 tank",
+  "T72 tanks",
+  "T72 (tank)",
+  "T-72 (1973)",
+  "T-72 (1973) tank",
+  "T-72 (1973) tanks",
+  "T-72 (1973) (tank)"
+ ],
+ "t72_a": [
+  "T-72A",
+  "T-72A tank",
+  "T-72A tanks",
+  "T-72A (tank)",
+  "T72A",
+  "T72A tank",
+  "T72A tanks",
+  "T72A (tank)",
+  "T-72A obr. 1979",
+  "T-72A obr. 1979 tank",
+  "T-72A obr. 1979 tanks",
+  "T-72A obr. 1979 (tank)"
+ ],
+ "t72_m": [
+  "T-72M",
+  "T-72M tank",
+  "T-72M tanks",
+  "T-72M (tank)",
+  "T72M",
+  "T72M tank",
+  "T72M tanks",
+  "T72M (tank)"
+ ],
+ "t72_m1": [
+  "T-72M1",
+  "T-72M1 tank",
+  "T-72M1 tanks",
+  "T-72M1 (tank)",
+  "T72M1",
+  "T72M1 tank",
+  "T72M1 tanks",
+  "T72M1 (tank)"
+ ],
+ "t72_s": [
+  "T-72S",
+  "T-72S tank",
+  "T-72S tanks",
+  "T-72S (tank)",
+  "T72S",
+  "T72S tank",
+  "T72S tanks",
+  "T72S (tank)"
+ ],
+ "t72_b": [
+  "T-72B",
+  "T-72B tank",
+  "T-72B tanks",
+  "T-72B (tank)",
+  "T72B",
+  "T72B tank",
+  "T72B tanks",
+  "T72B (tank)",
+  "T-72B obr. 1985",
+  "T-72B obr. 1985 tank",
+  "T-72B obr. 1985 tanks",
+  "T-72B obr. 1985 (tank)"
+ ],
+ "t72_ba": [
+  "T-72BA",
+  "T-72BA tank",
+  "T-72BA tanks",
+  "T-72BA (tank)",
+  "T72BA",
+  "T72BA tank",
+  "T72BA tanks",
+  "T72BA (tank)"
+ ],
+ "t72_b3": [
+  "T-72B3",
+  "T-72B3 tank",
+  "T-72B3 tanks",
+  "T-72B3 (tank)",
+  "T72B3",
+  "T72B3 tank",
+  "T72B3 tanks",
+  "T72B3 (tank)",
+  "T-72B3 obr. 2016",
+  "T-72B3 obr. 2016 tank",
+  "T-72B3 obr. 2016 tanks",
+  "T-72B3 obr. 2016 (tank)",
+  "T-72B3 2016",
+  "T-72B3 2016 tank",
+  "T-72B3 2016 tanks",
+  "T-72B3 2016 (tank)"
+ ],
+ "t72_b3m": [
+  "T-72B3M",
+  "T-72B3M tank",
+  "T-72B3M tanks",
+  "T-72B3M (tank)",
+  "T72B3M",
+  "T72B3M tank",
+  "T72B3M tanks",
+  "T72B3M (tank)",
+  "T-72B3 obr. 2022",
+  "T-72B3 obr. 2022 tank",
+  "T-72B3 obr. 2022 tanks",
+  "T-72B3 obr. 2022 (tank)"
+ ],
+ "t72_av": [
+  "T-72AV",
+  "T-72AV tank",
+  "T-72AV tanks",
+  "T-72AV (tank)",
+  "T72AV",
+  "T72AV tank",
+  "T72AV tanks",
+  "T72AV (tank)"
+ ],
+ "t90_early": [
+  "T-90",
+  "T-90 (early)",
+  "T-90 (early) tank",
+  "T-90 (early) tanks",
+  "T-90 (early) (tank)",
+  "T-90 tank",
+  "T-90 tanks",
+  "T-90 (tank)",
+  "T90",
+  "T90 tank",
+  "T90 tanks",
+  "T90 (tank)",
+  "T-90 1992",
+  "T-90 1992 tank",
+  "T-90 1992 tanks",
+  "T-90 1992 (tank)"
+ ],
+ "t90_a": [
+  "T-90A",
+  "T-90A tank",
+  "T-90A tanks",
+  "T-90A (tank)",
+  "T90A",
+  "T90A tank",
+  "T90A tanks",
+  "T90A (tank)",
+  "T-90A Vladimir",
+  "T-90A Vladimir tank",
+  "T-90A Vladimir tanks",
+  "T-90A Vladimir (tank)"
+ ],
+ "t90_s": [
+  "T-90S",
+  "T-90S tank",
+  "T-90S tanks",
+  "T-90S (tank)",
+  "T90S",
+  "T90S tank",
+  "T90S tanks",
+  "T90S (tank)"
+ ],
+ "t90_m": [
+  "T-90M",
+  "T-90M tank",
+  "T-90M tanks",
+  "T-90M (tank)",
+  "T90M",
+  "T90M tank",
+  "T90M tanks",
+  "T90M (tank)",
+  "Proryv",
+  "Proryv tank",
+  "Proryv tanks",
+  "Proryv (tank)",
+  "Proryv-3",
+  "Proryv-3 tank",
+  "Proryv-3 tanks",
+  "Proryv-3 (tank)"
+ ],
+ "t90_ms": [
+  "T-90MS",
+  "T-90MS tank",
+  "T-90MS tanks",
+  "T-90MS (tank)",
+  "T90MS",
+  "T90MS tank",
+  "T90MS tanks",
+  "T90MS (tank)",
+  "T-90S Modernized",
+  "T-90S Modernized tank",
+  "T-90S Modernized tanks",
+  "T-90S Modernized (tank)"
+ ],
+ "t90_sm": [
+  "T-90SM",
+  "T-90SM tank",
+  "T-90SM tanks",
+  "T-90SM (tank)",
+  "T90SM",
+  "T90SM tank",
+  "T90SM tanks",
+  "T90SM (tank)"
+ ],
+ "t90_bhishma": [
+  "T-90 Bhishma",
+  "T-90S Bhishma",
+  "T-90S Bhishma tank",
+  "T-90S Bhishma tanks",
+  "T-90S Bhishma (tank)",
+  "Bhishma",
+  "Bhishma tank",
+  "Bhishma tanks",
+  "Bhishma (tank)",
+  "T-90 Bhishma tank",
+  "T-90 Bhishma tanks",
+  "T-90 Bhishma (tank)",
+  "T-90S (India)",
+  "T-90S (India) tank",
+  "T-90S (India) tanks",
+  "T-90S (India) (tank)"
+ ],
+ "m1_m1": [
+  "M1 Abrams",
+  "M1",
+  "M1 tank",
+  "M1 tanks",
+  "M1 (tank)",
+  "M1 (1980)",
+  "M1 (1980) tank",
+  "M1 (1980) tanks",
+  "M1 (1980) (tank)",
+  "M1 Abrams (original)",
+  "M1 Abrams (original) tank",
+  "M1 Abrams (original) tanks",
+  "M1 Abrams (original) (tank)",
+  "Abrams M1",
+  "Abrams M1 tank",
+  "Abrams M1 tanks",
+  "Abrams M1 (tank)"
+ ],
+ "m1_m1ip": [
+  "M1IP",
+  "M1IP tank",
+  "M1IP tanks",
+  "M1IP (tank)",
+  "M1 IP",
+  "M1 IP tank",
+  "M1 IP tanks",
+  "M1 IP (tank)",
+  "M1 Improved Performance",
+  "M1 Improved Performance tank",
+  "M1 Improved Performance tanks",
+  "M1 Improved Performance (tank)",
+  "M1IP Abrams"
+ ],
+ "m1_m1a1": [
+  "M1A1 Abrams",
+  "M1A1",
+  "M1A1 tank",
+  "M1A1 tanks",
+  "M1A1 (tank)",
+  "M1A1 Abrams tank",
+  "M1A1 Abrams tanks",
+  "M1A1 Abrams (tank)"
+ ],
+ "m1_m1a1sa": [
+  "M1A1SA",
+  "M1A1SA tank",
+  "M1A1SA tanks",
+  "M1A1SA (tank)",
+  "M1A1 SA",
+  "M1A1 SA tank",
+  "M1A1 SA tanks",
+  "M1A1 SA (tank)",
+  "M1A1 Situational Awareness",
+  "M1A1 Situational Awareness tank",
+  "M1A1 Situational Awareness tanks",
+  "M1A1 Situational Awareness (tank)",
+  "M1A1SA Abrams"
+ ],
+ "m1_m1a2": [
+  "M1A2 Abrams",
+  "M1A2",
+  "M1A2 tank",
+  "M1A2 tanks",
+  "M1A2 (tank)",
+  "M1A2 Abrams tank",
+  "M1A2 Abrams tanks",
+  "M1A2 Abrams (tank)"
+ ],
+ "m1_m1a2sep": [
+  "M1A2 SEP Abrams",
+  "M1A2 SEP",
+  "M1A2 SEP tank",
+  "M1A2 SEP tanks",
+  "M1A2 SEP (tank)",
+  "M1A2SEP",
+  "M1A2SEP tank",
+  "M1A2SEP tanks",
+  "M1A2SEP (tank)",
+  "M1A2 SEPv1",
+  "M1A2 SEPv1 tank",
+  "M1A2 SEPv1 tanks",
+  "M1A2 SEPv1 (tank)",
+  "M1A2 SEP v1",
+  "M1A2 SEP v1 tank",
+  "M1A2 SEP v1 tanks",
+  "M1A2 SEP v1 (tank)"
+ ],
+ "m1_m1a2sepv2": [
+  "M1A2 SEPv2 Abrams",
+  "M1A2 SEPv2",
+  "M1A2 SEPv2 tank",
+  "M1A2 SEPv2 tanks",
+  "M1A2 SEPv2 (tank)",
+  "M1A2 SEP v2",
+  "M1A2 SEP v2 tank",
+  "M1A2 SEP v2 tanks",
+  "M1A2 SEP v2 (tank)",
+  "M1A2SEPv2",
+  "M1A2SEPv2 tank",
+  "M1A2SEPv2 tanks",
+  "M1A2SEPv2 (tank)",
+  "M1A2 SEP V2",
+  "M1A2 SEP V2 tank",
+  "M1A2 SEP V2 tanks",
+  "M1A2 SEP V2 (tank)"
+ ],
+ "m1_m1a2sepv3": [
+  "M1A2 SEPv3 Abrams",
+  "M1A2 SEPv3",
+  "M1A2C Abrams",
+  "M1A2 SEPv3 tank",
+  "M1A2 SEPv3 tanks",
+  "M1A2 SEPv3 (tank)",
+  "M1A2 SEP v3",
+  "M1A2 SEP v3 tank",
+  "M1A2 SEP v3 tanks",
+  "M1A2 SEP v3 (tank)",
+  "M1A2SEPv3",
+  "M1A2SEPv3 tank",
+  "M1A2SEPv3 tanks",
+  "M1A2SEPv3 (tank)",
+  "M1A2C",
+  "M1A2C tank",
+  "M1A2C tanks",
+  "M1A2C (tank)"
+ ],
+ "leopard2_a4": [
+  "Leopard 2A4",
+  "Leopard 2A4 tank",
+  "Leopard 2A4 tanks",
+  "Leopard 2A4 (tank)",
+  "Leopard 2 A4",
+  "Leopard 2 A4 tank",
+  "Leopard 2 A4 tanks",
+  "Leopard 2 A4 (tank)",
+  "Leo 2A4",
+  "Leo 2A4 tank",
+  "Leo 2A4 tanks",
+  "Leo 2A4 (tank)"
+ ],
+ "leopard2_a5": [
+  "Leopard 2A5",
+  "Leopard 2A5 tank",
+  "Leopard 2A5 tanks",
+  "Leopard 2A5 (tank)",
+  "Leopard 2 A5",
+  "Leopard 2 A5 tank",
+  "Leopard 2 A5 tanks",
+  "Leopard 2 A5 (tank)",
+  "Leo 2A5",
+  "Leo 2A5 tank",
+  "Leo 2A5 tanks",
+  "Leo 2A5 (tank)"
+ ],
+ "leopard2_a6": [
+  "Leopard 2A6",
+  "Leopard 2A6 tank",
+  "Leopard 2A6 tanks",
+  "Leopard 2A6 (tank)",
+  "Leopard 2 A6",
+  "Leopard 2 A6 tank",
+  "Leopard 2 A6 tanks",
+  "Leopard 2 A6 (tank)",
+  "Leo 2A6",
+  "Leo 2A6 tank",
+  "Leo 2A6 tanks",
+  "Leo 2A6 (tank)"
+ ],
+ "leopard2_a7": [
+  "Leopard 2A7",
+  "Leopard 2A7 tank",
+  "Leopard 2A7 tanks",
+  "Leopard 2A7 (tank)",
+  "Leopard 2 A7",
+  "Leopard 2 A7 tank",
+  "Leopard 2 A7 tanks",
+  "Leopard 2 A7 (tank)",
+  "Leopard 2A7+",
+  "Leopard 2A7+ tank",
+  "Leopard 2A7+ tanks",
+  "Leopard 2A7+ (tank)",
+  "Leopard 2A7 plus",
+  "Leopard 2A7 plus tank",
+  "Leopard 2A7 plus tanks",
+  "Leopard 2A7 plus (tank)"
+ ],
+ "leopard2_a7v": [
+  "Leopard 2A7V",
+  "Leopard 2A7V tank",
+  "Leopard 2A7V tanks",
+  "Leopard 2A7V (tank)",
+  "Leopard 2 A7V",
+  "Leopard 2 A7V tank",
+  "Leopard 2 A7V tanks",
+  "Leopard 2 A7V (tank)"
+ ],
+ "leopard2_a8": [
+  "Leopard 2A8",
+  "Leopard 2A8 tank",
+  "Leopard 2A8 tanks",
+  "Leopard 2A8 (tank)",
+  "Leopard 2 A8",
+  "Leopard 2 A8 tank",
+  "Leopard 2 A8 tanks",
+  "Leopard 2 A8 (tank)"
+ ],
+ "leopard2_strv122": [
+  "Strv 122",
+  "Stridsvagn 122",
+  "Strv 122 tank",
+  "Strv 122 tanks",
+  "Strv 122 (tank)",
+  "Stridsvagn 122 tank",
+  "Stridsvagn 122 tanks",
+  "Stridsvagn 122 (tank)",
+  "Strv122",
+  "Strv122 tank",
+  "Strv122 tanks",
+  "Strv122 (tank)"
+ ],
+ "leopard2_e": [
+  "Leopard 2E",
+  "Leopard 2E tank",
+  "Leopard 2E tanks",
+  "Leopard 2E (tank)",
+  "Leopard 2E Spain",
+  "Leopard 2E Spain tank",
+  "Leopard 2E Spain tanks",
+  "Leopard 2E Spain (tank)",
+  "Leopard 2 E",
+  "Leopard 2 E tank",
+  "Leopard 2 E tanks",
+  "Leopard 2 E (tank)"
+ ],
+ "leopard2_pl": [
+  "Leopard 2PL",
+  "Leopard 2PL tank",
+  "Leopard 2PL tanks",
+  "Leopard 2PL (tank)",
+  "Leopard 2 PL",
+  "Leopard 2 PL tank",
+  "Leopard 2 PL tanks",
+  "Leopard 2 PL (tank)"
+ ],
+ "t80_t80": [
+  "T-80",
+  "T-80 (original)",
+  "T-80 (original) tank",
+  "T-80 (original) tanks",
+  "T-80 (original) (tank)",
+  "T-80 tank",
+  "T-80 tanks",
+  "T-80 (tank)",
+  "T80",
+  "T80 tank",
+  "T80 tanks",
+  "T80 (tank)",
+  "T-80 (1976)",
+  "T-80 (1976) tank",
+  "T-80 (1976) tanks",
+  "T-80 (1976) (tank)"
+ ],
+ "t80_b": [
+  "T-80B",
+  "T-80B tank",
+  "T-80B tanks",
+  "T-80B (tank)",
+  "T80B",
+  "T80B tank",
+  "T80B tanks",
+  "T80B (tank)"
+ ],
+ "t80_bv": [
+  "T-80BV",
+  "T-80BV tank",
+  "T-80BV tanks",
+  "T-80BV (tank)",
+  "T80BV",
+  "T80BV tank",
+  "T80BV tanks",
+  "T80BV (tank)"
+ ],
+ "t80_u": [
+  "T-80U",
+  "T-80U tank",
+  "T-80U tanks",
+  "T-80U (tank)",
+  "T80U",
+  "T80U tank",
+  "T80U tanks",
+  "T80U (tank)"
+ ],
+ "t80_ud": [
+  "T-80UD",
+  "T-80UD tank",
+  "T-80UD tanks",
+  "T-80UD (tank)",
+  "T80UD",
+  "T80UD tank",
+  "T80UD tanks",
+  "T80UD (tank)"
+ ],
+ "t80_ue1": [
+  "T-80UE-1",
+  "T-80UE-1 tank",
+  "T-80UE-1 tanks",
+  "T-80UE-1 (tank)",
+  "T80UE1",
+  "T80UE1 tank",
+  "T80UE1 tanks",
+  "T80UE1 (tank)",
+  "T-80UE",
+  "T-80UE tank",
+  "T-80UE tanks",
+  "T-80UE (tank)"
+ ],
+ "t80_bvm": [
+  "T-80BVM",
+  "T-80BVM tank",
+  "T-80BVM tanks",
+  "T-80BVM (tank)",
+  "T80BVM",
+  "T80BVM tank",
+  "T80BVM tanks",
+  "T80BVM (tank)"
+ ],
+ "t64_a": [
+  "T-64A",
+  "T-64A tank",
+  "T-64A tanks",
+  "T-64A (tank)",
+  "T64A",
+  "T64A tank",
+  "T64A tanks",
+  "T64A (tank)"
+ ],
+ "t64_b": [
+  "T-64B",
+  "T-64B tank",
+  "T-64B tanks",
+  "T-64B (tank)",
+  "T64B",
+  "T64B tank",
+  "T64B tanks",
+  "T64B (tank)"
+ ],
+ "t64_bv": [
+  "T-64BV",
+  "T-64BV tank",
+  "T-64BV tanks",
+  "T-64BV (tank)",
+  "T64BV",
+  "T64BV tank",
+  "T64BV tanks",
+  "T64BV (tank)"
+ ],
+ "t64_bm": [
+  "T-64BM Bulat",
+  "T-64BM",
+  "T-64BM Bulat tank",
+  "T-64BM Bulat tanks",
+  "T-64BM Bulat (tank)",
+  "T-64BM tank",
+  "T-64BM tanks",
+  "T-64BM (tank)",
+  "Bulat",
+  "Bulat tank",
+  "Bulat tanks",
+  "Bulat (tank)",
+  "T64BM",
+  "T64BM tank",
+  "T64BM tanks",
+  "T64BM (tank)"
+ ],
+ "t54_early": [
+  "T-54",
+  "T-54 (early)",
+  "T-54 (early) tank",
+  "T-54 (early) tanks",
+  "T-54 (early) (tank)",
+  "T-54 tank",
+  "T-54 tanks",
+  "T-54 (tank)",
+  "T54",
+  "T54 tank",
+  "T54 tanks",
+  "T54 (tank)",
+  "T-54 (1949)",
+  "T-54 (1949) tank",
+  "T-54 (1949) tanks",
+  "T-54 (1949) (tank)"
+ ],
+ "t54_a": [
+  "T-54A",
+  "T-54A tank",
+  "T-54A tanks",
+  "T-54A (tank)",
+  "T54A",
+  "T54A tank",
+  "T54A tanks",
+  "T54A (tank)"
+ ],
+ "t54_b": [
+  "T-54B",
+  "T-54B tank",
+  "T-54B tanks",
+  "T-54B (tank)",
+  "T54B",
+  "T54B tank",
+  "T54B tanks",
+  "T54B (tank)"
+ ],
+ "t55_t55": [
+  "T-55",
+  "T-55 (original)",
+  "T-55 (original) tank",
+  "T-55 (original) tanks",
+  "T-55 (original) (tank)",
+  "T-55 tank",
+  "T-55 tanks",
+  "T-55 (tank)",
+  "T55",
+  "T55 tank",
+  "T55 tanks",
+  "T55 (tank)"
+ ],
+ "t55_a": [
+  "T-55A",
+  "T-55A tank",
+  "T-55A tanks",
+  "T-55A (tank)",
+  "T55A",
+  "T55A tank",
+  "T55A tanks",
+  "T55A (tank)"
+ ],
+ "t55_am": [
+  "T-55AM",
+  "T-55AM tank",
+  "T-55AM tanks",
+  "T-55AM (tank)",
+  "T55AM",
+  "T55AM tank",
+  "T55AM tanks",
+  "T55AM (tank)"
+ ],
+ "t55_m": [
+  "T-55M",
+  "T-55M tank",
+  "T-55M tanks",
+  "T-55M (tank)",
+  "T55M",
+  "T55M tank",
+  "T55M tanks",
+  "T55M (tank)"
+ ],
+ "t62_t62": [
+  "T-62",
+  "T-62 (original)",
+  "T-62 (original) tank",
+  "T-62 (original) tanks",
+  "T-62 (original) (tank)",
+  "T-62 tank",
+  "T-62 tanks",
+  "T-62 (tank)",
+  "T62",
+  "T62 tank",
+  "T62 tanks",
+  "T62 (tank)"
+ ],
+ "t62_m": [
+  "T-62M",
+  "T-62M tank",
+  "T-62M tanks",
+  "T-62M (tank)",
+  "T62M",
+  "T62M tank",
+  "T62M tanks",
+  "T62M (tank)"
+ ],
+ "m60_m60": [
+  "M60 Patton",
+  "M60",
+  "M60 tank",
+  "M60 tanks",
+  "M60 (tank)",
+  "M60 (1960)",
+  "M60 (1960) tank",
+  "M60 (1960) tanks",
+  "M60 (1960) (tank)",
+  "M60 Patton tank",
+  "M60 Patton tanks",
+  "M60 Patton (tank)"
+ ],
+ "m60_a1": [
+  "M60A1",
+  "M60A1 tank",
+  "M60A1 tanks",
+  "M60A1 (tank)",
+  "M60 A1",
+  "M60 A1 tank",
+  "M60 A1 tanks",
+  "M60 A1 (tank)"
+ ],
+ "m60_a2": [
+  "M60A2",
+  "M60A2 tank",
+  "M60A2 tanks",
+  "M60A2 (tank)",
+  "M60A2 Starship",
+  "M60A2 Starship tank",
+  "M60A2 Starship tanks",
+  "M60A2 Starship (tank)",
+  "Starship",
+  "Starship tank",
+  "Starship tanks",
+  "Starship (tank)",
+  "M60 A2",
+  "M60 A2 tank",
+  "M60 A2 tanks",
+  "M60 A2 (tank)"
+ ],
+ "m60_a3": [
+  "M60A3",
+  "M60A3 tank",
+  "M60A3 tanks",
+  "M60A3 (tank)",
+  "M60 A3",
+  "M60 A3 tank",
+  "M60 A3 tanks",
+  "M60 A3 (tank)",
+  "M60A3 TTS",
+  "M60A3 TTS tank",
+  "M60A3 TTS tanks",
+  "M60A3 TTS (tank)"
+ ],
+ "m48_a1": [
+  "M48A1",
+  "M48A1 tank",
+  "M48A1 tanks",
+  "M48A1 (tank)"
+ ],
+ "m48_a2": [
+  "M48A2",
+  "M48A2 tank",
+  "M48A2 tanks",
+  "M48A2 (tank)"
+ ],
+ "m48_a3": [
+  "M48A3",
+  "M48A3 tank",
+  "M48A3 tanks",
+  "M48A3 (tank)"
+ ],
+ "m48_a5": [
+  "M48A5",
+  "M48A5 tank",
+  "M48A5 tanks",
+  "M48A5 (tank)"
+ ],
+ "leopard1_a1": [
+  "Leopard 1A1",
+  "Leopard 1A1 tank",
+  "Leopard 1A1 tanks",
+  "Leopard 1A1 (tank)"
+ ],
+ "leopard1_a3": [
+  "Leopard 1A3",
+  "Leopard 1A3 tank",
+  "Leopard 1A3 tanks",
+  "Leopard 1A3 (tank)"
+ ],
+ "leopard1_a4": [
+  "Leopard 1A4",
+  "Leopard 1A4 tank",
+  "Leopard 1A4 tanks",
+  "Leopard 1A4 (tank)"
+ ],
+ "leopard1_a5": [
+  "Leopard 1A5",
+  "Leopard 1A5 tank",
+  "Leopard 1A5 tanks",
+  "Leopard 1A5 (tank)"
+ ],
+ "merkava_mk1": [
+  "Merkava Mk 1",
+  "Merkava Mk 1 tank",
+  "Merkava Mk 1 tanks",
+  "Merkava Mk 1 (tank)",
+  "Merkava 1",
+  "Merkava 1 tank",
+  "Merkava 1 tanks",
+  "Merkava 1 (tank)",
+  "Merkava I",
+  "Merkava I tank",
+  "Merkava I tanks",
+  "Merkava I (tank)",
+  "Merkava Mk I",
+  "Merkava Mk I tank",
+  "Merkava Mk I tanks",
+  "Merkava Mk I (tank)"
+ ],
+ "merkava_mk2": [
+  "Merkava Mk 2",
+  "Merkava Mk 2 tank",
+  "Merkava Mk 2 tanks",
+  "Merkava Mk 2 (tank)",
+  "Merkava 2",
+  "Merkava 2 tank",
+  "Merkava 2 tanks",
+  "Merkava 2 (tank)",
+  "Merkava II",
+  "Merkava II tank",
+  "Merkava II tanks",
+  "Merkava II (tank)",
+  "Merkava Mk II",
+  "Merkava Mk II tank",
+  "Merkava Mk II tanks",
+  "Merkava Mk II (tank)"
+ ],
+ "merkava_mk3": [
+  "Merkava Mk 3",
+  "Merkava Mk 3 tank",
+  "Merkava Mk 3 tanks",
+  "Merkava Mk 3 (tank)",
+  "Merkava 3",
+  "Merkava 3 tank",
+  "Merkava 3 tanks",
+  "Merkava 3 (tank)",
+  "Merkava III",
+  "Merkava III tank",
+  "Merkava III tanks",
+  "Merkava III (tank)",
+  "Merkava Mk III",
+  "Merkava Mk III tank",
+  "Merkava Mk III tanks",
+  "Merkava Mk III (tank)"
+ ],
+ "merkava_mk4": [
+  "Merkava Mk 4",
+  "Merkava Mk 4 tank",
+  "Merkava Mk 4 tanks",
+  "Merkava Mk 4 (tank)",
+  "Merkava 4",
+  "Merkava 4 tank",
+  "Merkava 4 tanks",
+  "Merkava 4 (tank)",
+  "Merkava IV",
+  "Merkava IV tank",
+  "Merkava IV tanks",
+  "Merkava IV (tank)",
+  "Merkava Mk IV",
+  "Merkava Mk IV tank",
+  "Merkava Mk IV tanks",
+  "Merkava Mk IV (tank)"
+ ],
+ "merkava_mk4m": [
+  "Merkava Mk 4M",
+  "Merkava Mk 4M tank",
+  "Merkava Mk 4M tanks",
+  "Merkava Mk 4M (tank)",
+  "Merkava 4M",
+  "Merkava 4M tank",
+  "Merkava 4M tanks",
+  "Merkava 4M (tank)",
+  "Merkava IVM",
+  "Merkava IVM tank",
+  "Merkava IVM tanks",
+  "Merkava IVM (tank)",
+  "Merkava Mk 4M Windbreaker",
+  "Merkava Mk 4M Windbreaker tank",
+  "Merkava Mk 4M Windbreaker tanks",
+  "Merkava Mk 4M Windbreaker (tank)"
+ ],
+ "centurion_mk3": [
+  "Centurion Mk 3",
+  "Centurion Mk 3 tank",
+  "Centurion Mk 3 tanks",
+  "Centurion Mk 3 (tank)"
+ ],
+ "centurion_mk5": [
+  "Centurion Mk 5",
+  "Centurion Mk 5 tank",
+  "Centurion Mk 5 tanks",
+  "Centurion Mk 5 (tank)"
+ ],
+ "centurion_mk13": [
+  "Centurion Mk 13",
+  "Centurion Mk 13 tank",
+  "Centurion Mk 13 tanks",
+  "Centurion Mk 13 (tank)"
+ ],
+ "chieftain_mk3": [
+  "Chieftain Mk 3",
+  "Chieftain Mk 3 tank",
+  "Chieftain Mk 3 tanks",
+  "Chieftain Mk 3 (tank)"
+ ],
+ "chieftain_mk5": [
+  "Chieftain Mk 5",
+  "Chieftain Mk 5 tank",
+  "Chieftain Mk 5 tanks",
+  "Chieftain Mk 5 (tank)"
+ ],
+ "m4_m4": [
+  "M4 Sherman",
+  "M4 (75)",
+  "M4 (75) tank",
+  "M4 (75) tanks",
+  "M4 (75) (tank)",
+  "M4",
+  "M4 tank",
+  "M4 tanks",
+  "M4 (tank)",
+  "M4 Sherman (75 mm)",
+  "M4 Sherman (75 mm) tank",
+  "M4 Sherman (75 mm) tanks",
+  "M4 Sherman (75 mm) (tank)"
+ ],
+ "m4_m4_105": [
+  "M4 (105)",
+  "M4 (105) tank",
+  "M4 (105) tanks",
+  "M4 (105) (tank)",
+  "M4 105",
+  "M4 105 tank",
+  "M4 105 tanks",
+  "M4 105 (tank)",
+  "M4 Sherman 105",
+  "M4 Sherman 105 tank",
+  "M4 Sherman 105 tanks",
+  "M4 Sherman 105 (tank)"
+ ],
+ "m4_a1": [
+  "M4A1",
+  "M4A1 tank",
+  "M4A1 tanks",
+  "M4A1 (tank)",
+  "M4A1 Sherman",
+  "M4A1 Sherman tank",
+  "M4A1 Sherman tanks",
+  "M4A1 Sherman (tank)"
+ ],
+ "m4_a2": [
+  "M4A2",
+  "M4A2 tank",
+  "M4A2 tanks",
+  "M4A2 (tank)",
+  "M4A2 Sherman",
+  "M4A2 Sherman tank",
+  "M4A2 Sherman tanks",
+  "M4A2 Sherman (tank)"
+ ],
+ "m4_a3": [
+  "M4A3",
+  "M4A3 tank",
+  "M4A3 tanks",
+  "M4A3 (tank)",
+  "M4A3 Sherman",
+  "M4A3 Sherman tank",
+  "M4A3 Sherman tanks",
+  "M4A3 Sherman (tank)",
+  "M4A3 (75)",
+  "M4A3 (75) tank",
+  "M4A3 (75) tanks",
+  "M4A3 (75) (tank)"
+ ],
+ "m4_a3_76w": [
+  "M4A3(76)W",
+  "M4A3(76)W tank",
+  "M4A3(76)W tanks",
+  "M4A3(76)W (tank)",
+  "M4A3 76 W",
+  "M4A3 76 W tank",
+  "M4A3 76 W tanks",
+  "M4A3 76 W (tank)",
+  "M4A3 (76) W",
+  "M4A3 (76) W tank",
+  "M4A3 (76) W tanks",
+  "M4A3 (76) W (tank)",
+  "M4A3(76)",
+  "M4A3(76) tank",
+  "M4A3(76) tanks",
+  "M4A3(76) (tank)"
+ ],
+ "m4_a3e2": [
+  "M4A3E2 Jumbo",
+  "M4A3E2",
+  "M4A3E2 Jumbo tank",
+  "M4A3E2 Jumbo tanks",
+  "M4A3E2 Jumbo (tank)",
+  "M4A3E2 tank",
+  "M4A3E2 tanks",
+  "M4A3E2 (tank)",
+  "Sherman Jumbo",
+  "Sherman Jumbo tank",
+  "Sherman Jumbo tanks",
+  "Sherman Jumbo (tank)",
+  "Jumbo",
+  "Jumbo tank",
+  "Jumbo tanks",
+  "Jumbo (tank)"
+ ],
+ "m4_a3e8": [
+  "M4A3E8",
+  "M4A3E8 tank",
+  "M4A3E8 tanks",
+  "M4A3E8 (tank)",
+  "Easy Eight",
+  "Easy Eight tank",
+  "Easy Eight tanks",
+  "Easy Eight (tank)",
+  "M4A3E8 Easy Eight",
+  "M4A3E8 Easy Eight tank",
+  "M4A3E8 Easy Eight tanks",
+  "M4A3E8 Easy Eight (tank)",
+  "M4A3E8 Sherman",
+  "M4A3E8 Sherman tank",
+  "M4A3E8 Sherman tanks",
+  "M4A3E8 Sherman (tank)"
+ ],
+ "m4_a4": [
+  "M4A4",
+  "M4A4 tank",
+  "M4A4 tanks",
+  "M4A4 (tank)",
+  "M4A4 Sherman",
+  "M4A4 Sherman tank",
+  "M4A4 Sherman tanks",
+  "M4A4 Sherman (tank)"
+ ],
+ "m4_firefly": [
+  "Sherman Firefly",
+  "Sherman Firefly tank",
+  "Sherman Firefly tanks",
+  "Sherman Firefly (tank)",
+  "Firefly",
+  "Firefly tank",
+  "Firefly tanks",
+  "Firefly (tank)",
+  "Sherman VC",
+  "Sherman VC tank",
+  "Sherman VC tanks",
+  "Sherman VC (tank)",
+  "M4A4 Firefly",
+  "M4A4 Firefly tank",
+  "M4A4 Firefly tanks",
+  "M4A4 Firefly (tank)"
+ ],
+ "panzer4_d": [
+  "Panzerkampfwagen IV Ausf\u00fchrung D",
+  "Panzer IV Ausf. D",
+  "Panzer IV Ausf. D tank",
+  "Panzer IV Ausf. D tanks",
+  "Panzer IV Ausf. D (tank)",
+  "Pz IV D",
+  "Pz IV D tank",
+  "Pz IV D tanks",
+  "Pz IV D (tank)"
+ ],
+ "panzer4_f2": [
+  "Panzerkampfwagen IV Ausf\u00fchrung F2",
+  "Panzer IV Ausf. F2",
+  "Panzer IV Ausf. F2 tank",
+  "Panzer IV Ausf. F2 tanks",
+  "Panzer IV Ausf. F2 (tank)",
+  "Pz IV F2",
+  "Pz IV F2 tank",
+  "Pz IV F2 tanks",
+  "Pz IV F2 (tank)",
+  "Panzer IV F2",
+  "Panzer IV F2 tank",
+  "Panzer IV F2 tanks",
+  "Panzer IV F2 (tank)"
+ ],
+ "panzer4_g": [
+  "Panzerkampfwagen IV Ausf\u00fchrung G",
+  "Panzer IV Ausf. G",
+  "Panzer IV Ausf. G tank",
+  "Panzer IV Ausf. G tanks",
+  "Panzer IV Ausf. G (tank)",
+  "Pz IV G",
+  "Pz IV G tank",
+  "Pz IV G tanks",
+  "Pz IV G (tank)"
+ ],
+ "panzer4_h": [
+  "Panzerkampfwagen IV Ausf\u00fchrung H",
+  "Panzer IV Ausf. H",
+  "Panzer IV Ausf. H tank",
+  "Panzer IV Ausf. H tanks",
+  "Panzer IV Ausf. H (tank)",
+  "Pz IV H",
+  "Pz IV H tank",
+  "Pz IV H tanks",
+  "Pz IV H (tank)"
+ ],
+ "panzer4_j": [
+  "Panzerkampfwagen IV Ausf\u00fchrung J",
+  "Panzer IV Ausf. J",
+  "Panzer IV Ausf. J tank",
+  "Panzer IV Ausf. J tanks",
+  "Panzer IV Ausf. J (tank)",
+  "Pz IV J",
+  "Pz IV J tank",
+  "Pz IV J tanks",
+  "Pz IV J (tank)"
+ ],
+ "panzer3_j": [
+  "Panzerkampfwagen III Ausf\u00fchrung J",
+  "Panzer III Ausf. J",
+  "Panzer III Ausf. J tank",
+  "Panzer III Ausf. J tanks",
+  "Panzer III Ausf. J (tank)",
+  "Pz III J",
+  "Pz III J tank",
+  "Pz III J tanks",
+  "Pz III J (tank)"
+ ],
+ "panzer3_l": [
+  "Panzerkampfwagen III Ausf\u00fchrung L",
+  "Panzer III Ausf. L",
+  "Panzer III Ausf. L tank",
+  "Panzer III Ausf. L tanks",
+  "Panzer III Ausf. L (tank)",
+  "Pz III L",
+  "Pz III L tank",
+  "Pz III L tanks",
+  "Pz III L (tank)"
+ ],
+ "panzer3_m": [
+  "Panzerkampfwagen III Ausf\u00fchrung M",
+  "Panzer III Ausf. M",
+  "Panzer III Ausf. M tank",
+  "Panzer III Ausf. M tanks",
+  "Panzer III Ausf. M (tank)",
+  "Pz III M",
+  "Pz III M tank",
+  "Pz III M tanks",
+  "Pz III M (tank)"
+ ],
+ "panzer3_n": [
+  "Panzerkampfwagen III Ausf\u00fchrung N",
+  "Panzer III Ausf. N",
+  "Panzer III Ausf. N tank",
+  "Panzer III Ausf. N tanks",
+  "Panzer III Ausf. N (tank)",
+  "Pz III N",
+  "Pz III N tank",
+  "Pz III N tanks",
+  "Pz III N (tank)"
+ ],
+ "panther_d": [
+  "Panzerkampfwagen V Panther Ausf\u00fchrung D",
+  "Panther Ausf. D",
+  "Panther Ausf. D tank",
+  "Panther Ausf. D tanks",
+  "Panther Ausf. D (tank)",
+  "Panther D",
+  "Panther D tank",
+  "Panther D tanks",
+  "Panther D (tank)"
+ ],
+ "panther_a": [
+  "Panzerkampfwagen V Panther Ausf\u00fchrung A",
+  "Panther Ausf. A",
+  "Panther Ausf. A tank",
+  "Panther Ausf. A tanks",
+  "Panther Ausf. A (tank)",
+  "Panther A",
+  "Panther A tank",
+  "Panther A tanks",
+  "Panther A (tank)"
+ ],
+ "panther_g": [
+  "Panzerkampfwagen V Panther Ausf\u00fchrung G",
+  "Panther Ausf. G",
+  "Panther Ausf. G tank",
+  "Panther Ausf. G tanks",
+  "Panther Ausf. G (tank)",
+  "Panther G",
+  "Panther G tank",
+  "Panther G tanks",
+  "Panther G (tank)"
+ ],
+ "tiger2_porsche": [
+  "Panzerkampfwagen VI Tiger II with Porsche turret",
+  "Tiger II (Porsche turret)",
+  "Tiger II (Porsche turret) tank",
+  "Tiger II (Porsche turret) tanks",
+  "Tiger II (Porsche turret) (tank)",
+  "King Tiger Porsche turret",
+  "King Tiger Porsche turret tank",
+  "King Tiger Porsche turret tanks",
+  "King Tiger Porsche turret (tank)",
+  "Tiger II Porsche",
+  "Tiger II Porsche tank",
+  "Tiger II Porsche tanks",
+  "Tiger II Porsche (tank)"
+ ],
+ "t34_76": [
+  "T-34-76 tanks",
+  "T-34-76",
+  "T-34-76 tank",
+  "T-34-76 (tank)",
+  "T-34/76",
+  "T-34/76 tank",
+  "T-34/76 tanks",
+  "T-34/76 (tank)",
+  "T34/76",
+  "T34/76 tank",
+  "T34/76 tanks",
+  "T34/76 (tank)",
+  "T-34 Model 1940",
+  "T-34 Model 1940 tank",
+  "T-34 Model 1940 tanks",
+  "T-34 Model 1940 (tank)"
+ ],
+ "t34_85": [
+  "T-34-85 tanks",
+  "T-34-85",
+  "T-34-85 tank",
+  "T-34-85 (tank)",
+  "T-34/85",
+  "T-34/85 tank",
+  "T-34/85 tanks",
+  "T-34/85 (tank)",
+  "T34/85",
+  "T34/85 tank",
+  "T34/85 tanks",
+  "T34/85 (tank)",
+  "T-34-85 Model 1944",
+  "T-34-85 Model 1944 tank",
+  "T-34-85 Model 1944 tanks",
+  "T-34-85 Model 1944 (tank)"
+ ],
+ "kv1_kv1s": [
+  "KV-1S",
+  "KV-1S tank",
+  "KV-1S tanks",
+  "KV-1S (tank)",
+  "KV1S",
+  "KV1S tank",
+  "KV1S tanks",
+  "KV1S (tank)"
+ ],
+ "type99_99": [
+  "Type 99",
+  "Type 99 tank",
+  "Type 99 tanks",
+  "Type 99 (tank)",
+  "ZTZ-99",
+  "ZTZ-99 tank",
+  "ZTZ-99 tanks",
+  "ZTZ-99 (tank)"
+ ],
+ "type99_99a": [
+  "Type 99A",
+  "Type 99A tank",
+  "Type 99A tanks",
+  "Type 99A (tank)",
+  "ZTZ-99A",
+  "ZTZ-99A tank",
+  "ZTZ-99A tanks",
+  "ZTZ-99A (tank)",
+  "Type 99A2",
+  "Type 99A2 tank",
+  "Type 99A2 tanks",
+  "Type 99A2 (tank)"
+ ],
+ "type59_59": [
+  "Type 59 tank",
+  "Type 59",
+  "Type 59 tanks",
+  "Type 59 (tank)",
+  "ZTZ-59",
+  "ZTZ-59 tank",
+  "ZTZ-59 tanks",
+  "ZTZ-59 (tank)"
+ ],
+ "type59_69": [
+  "Type 69 tank",
+  "Type 69",
+  "Type 69 tanks",
+  "Type 69 (tank)",
+  "ZTZ-69",
+  "ZTZ-69 tank",
+  "ZTZ-69 tanks",
+  "ZTZ-69 (tank)"
+ ],
+ "type59_79": [
+  "Type 79",
+  "Type 79 tank",
+  "Type 79 tanks",
+  "Type 79 (tank)",
+  "ZTZ-79",
+  "ZTZ-79 tank",
+  "ZTZ-79 tanks",
+  "ZTZ-79 (tank)"
+ ],
+ "type59_59d": [
+  "Type 59D",
+  "Type 59D tank",
+  "Type 59D tanks",
+  "Type 59D (tank)",
+  "ZTZ-59D",
+  "ZTZ-59D tank",
+  "ZTZ-59D tanks",
+  "ZTZ-59D (tank)"
+ ],
+ "k1_k1": [
+  "K1 88-Tank",
+  "K1",
+  "K1 tank",
+  "K1 tanks",
+  "K1 (tank)",
+  "K1 88-Tank tank",
+  "K1 88-Tank tanks",
+  "K1 88-Tank (tank)",
+  "Type 88",
+  "Type 88 tank",
+  "Type 88 tanks",
+  "Type 88 (tank)"
+ ],
+ "k1_k1a1": [
+  "K1A1",
+  "K1A1 tank",
+  "K1A1 tanks",
+  "K1A1 (tank)"
+ ],
+ "k1_k1a2": [
+  "K1A2",
+  "K1A2 tank",
+  "K1A2 tanks",
+  "K1A2 (tank)"
+ ],
+ "amx30_amx30": [
+  "AMX-30",
+  "AMX-30 tank",
+  "AMX-30 tanks",
+  "AMX-30 (tank)",
+  "AMX-30 (original)",
+  "AMX-30 (original) tank",
+  "AMX-30 (original) tanks",
+  "AMX-30 (original) (tank)"
+ ],
+ "amx30_b2": [
+  "AMX-30B2",
+  "AMX-30B2 tank",
+  "AMX-30B2 tanks",
+  "AMX-30B2 (tank)",
+  "AMX 30 B2",
+  "AMX 30 B2 tank",
+  "AMX 30 B2 tanks",
+  "AMX 30 B2 (tank)"
+ ]
+}

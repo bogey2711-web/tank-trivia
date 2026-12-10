@@ -1,0 +1,132 @@
+"""Variants per vehicle family. Each variant is its own answer in 'exact variant' mode.
+(variant_id, display name, extra accepted aliases, extra Commons category guesses)
+Category guesses are *verified against Commons* by tools/verify_cats.py; variants without an existing
+category are dropped automatically."""
+
+VARIANTS = {
+ "t72": [
+  ("ural", "T-72 Ural", ["T-72", "T72", "T-72 (1973)", "Ural", "T-72 Ural-1", "T-72 obr. 1973"], ["T-72 Ural", "T-72 (Ural)"]),
+  ("a", "T-72A", ["T72A", "T-72A obr. 1979"], []),
+  ("m", "T-72M", ["T72M"], []),
+  ("m1", "T-72M1", ["T72M1"], []),
+  ("s", "T-72S", ["T72S"], []),
+  ("b", "T-72B", ["T72B", "T-72B obr. 1985"], []),
+  ("ba", "T-72BA", ["T72BA"], []),
+  ("b3", "T-72B3", ["T72B3", "T-72B3 obr. 2016", "T-72B3 2016"], []),
+  ("b3m", "T-72B3M", ["T72B3M", "T-72B3 obr. 2022"], []),
+  ("av", "T-72AV", ["T72AV"], []),
+ ],
+ "t90": [
+  ("early", "T-90 (early)", ["T-90", "T90", "T-90 1992", "T-90 (1992)"], ["T-90"]),
+  ("a", "T-90A", ["T90A", "T-90A Vladimir"], []),
+  ("s", "T-90S", ["T90S"], []),
+  ("m", "T-90M", ["T90M", "Proryv", "Proryv-3", "T-90M Proryv"], []),
+  ("ms", "T-90MS", ["T90MS", "T-90S Modernized"], []),
+  ("sm", "T-90SM", ["T90SM"], []),
+  ("bhishma", "T-90S Bhishma", ["Bhishma", "T-90 Bhishma", "T-90S (India)", "T-90 Indian"], ["T-90 Bhishma", "T-90S Bhishma"]),
+ ],
+ "m1": [
+  ("m1", "M1", ["M1 (1980)", "M1 Abrams", "Abrams M1"], ["M1 Abrams"]),
+  ("m1ip", "M1IP", ["M1 IP", "M1 Improved Performance"], []),
+  ("m1a1", "M1A1", ["M1A1 Abrams"], ["M1A1 Abrams"]),
+  ("m1a1sa", "M1A1SA", ["M1A1 SA", "M1A1 Situational Awareness"], []),
+  ("m1a2", "M1A2", ["M1A2 Abrams"], ["M1A2 Abrams"]),
+  ("m1a2sep", "M1A2 SEP", ["M1A2SEP", "M1A2 SEPv1", "M1A2 SEP v1"], ["M1A2 SEP Abrams", "M1A2 SEP"]),
+  ("m1a2sepv2", "M1A2 SEPv2", ["M1A2 SEP v2", "M1A2SEPv2", "M1A2 SEP V2"], ["M1A2 SEPv2 Abrams", "M1A2 SEPv2"]),
+  ("m1a2sepv3", "M1A2 SEPv3", ["M1A2 SEP v3", "M1A2SEPv3", "M1A2C", "M1A2 SEP V3"], ["M1A2 SEPv3 Abrams", "M1A2 SEPv3", "M1A2C Abrams"]),
+ ],
+ "leopard2": [
+  ("a4", "Leopard 2A4", ["Leopard 2 A4", "Leo 2A4"], []),
+  ("a5", "Leopard 2A5", ["Leopard 2 A5", "Leo 2A5"], []),
+  ("a6", "Leopard 2A6", ["Leopard 2 A6", "Leo 2A6"], []),
+  ("a7", "Leopard 2A7", ["Leopard 2 A7", "Leopard 2A7+", "Leopard 2A7 plus"], []),
+  ("a7v", "Leopard 2A7V", ["Leopard 2 A7V"], []),
+  ("a8", "Leopard 2A8", ["Leopard 2 A8"], []),
+  ("strv122", "Strv 122", ["Stridsvagn 122", "Strv122"], ["Strv 122", "Stridsvagn 122"]),
+  ("e", "Leopard 2E", ["Leopard 2E Spain", "Leopard 2 E"], []),
+  ("pl", "Leopard 2PL", ["Leopard 2 PL"], []),
+ ],
+ "t80": [
+  ("t80", "T-80 (original)", ["T-80", "T80", "T-80 (1976)"], ["T-80"]),
+  ("b", "T-80B", ["T80B"], []),
+  ("bv", "T-80BV", ["T80BV"], []),
+  ("u", "T-80U", ["T80U"], []),
+  ("ud", "T-80UD", ["T80UD"], []),
+  ("ue1", "T-80UE-1", ["T80UE1", "T-80UE"], []),
+  ("bvm", "T-80BVM", ["T80BVM"], []),
+ ],
+ "t64": [
+  ("a", "T-64A", ["T64A"], []), ("b", "T-64B", ["T64B"], []), ("bv", "T-64BV", ["T64BV"], []),
+  ("bm", "T-64BM Bulat", ["T-64BM", "Bulat", "T64BM"], ["T-64BM Bulat", "T-64BM"]),
+ ],
+ "t54": [
+  ("early", "T-54 (early)", ["T-54", "T54", "T-54 (1949)", "T-54-1", "T-54 model 1949"], ["T-54"]),
+  ("a", "T-54A", ["T54A"], []), ("b", "T-54B", ["T54B"], []),
+ ],
+ "t55": [
+  ("t55", "T-55 (original)", ["T-55", "T55"], ["T-55"]),
+  ("a", "T-55A", ["T55A"], []), ("am", "T-55AM", ["T55AM"], []), ("m", "T-55M", ["T55M"], []),
+ ],
+ "t62": [("t62", "T-62 (original)", ["T-62", "T62"], ["T-62"]), ("m", "T-62M", ["T62M"], [])],
+ "m60": [
+  ("m60", "M60", ["M60 (1960)", "M60 Patton"], ["M60 Patton"]),
+  ("a1", "M60A1", ["M60 A1"], []), ("a2", "M60A2", ["M60A2 Starship", "Starship", "M60 A2"], []),
+  ("a3", "M60A3", ["M60 A3", "M60A3 TTS"], []),
+ ],
+ "m48": [("a1", "M48A1", [], []), ("a2", "M48A2", [], []), ("a3", "M48A3", [], []), ("a5", "M48A5", [], [])],
+ "leopard1": [
+  ("a1", "Leopard 1A1", [], []), ("a3", "Leopard 1A3", [], []), ("a4", "Leopard 1A4", [], []), ("a5", "Leopard 1A5", [], []),
+ ],
+ "merkava": [
+  ("mk1", "Merkava Mk 1", ["Merkava 1", "Merkava I", "Merkava Mk I"], []),
+  ("mk2", "Merkava Mk 2", ["Merkava 2", "Merkava II", "Merkava Mk II"], []),
+  ("mk3", "Merkava Mk 3", ["Merkava 3", "Merkava III", "Merkava Mk III", "Merkava Mk 3 Baz", "Merkava 3 Baz"], []),
+  ("mk4", "Merkava Mk 4", ["Merkava 4", "Merkava IV", "Merkava Mk IV"], []),
+  ("mk4m", "Merkava Mk 4M", ["Merkava 4M", "Merkava IVM", "Merkava Mk 4M Windbreaker"], []),
+ ],
+ "centurion": [("mk3", "Centurion Mk 3", [], []), ("mk5", "Centurion Mk 5", [], []), ("mk13", "Centurion Mk 13", [], [])],
+ "chieftain": [("mk3", "Chieftain Mk 3", [], []), ("mk5", "Chieftain Mk 5", [], [])],
+ "m4": [
+  ("m4", "M4 (75)", ["M4", "M4 Sherman (75 mm)"], ["M4 Sherman"]),
+  ("m4_105", "M4 (105)", ["M4 105", "M4 Sherman 105"], []),
+  ("a1", "M4A1", ["M4A1 Sherman"], []), ("a2", "M4A2", ["M4A2 Sherman"], []), ("a3", "M4A3", ["M4A3 Sherman", "M4A3 (75)"], []),
+  ("a3_76w", "M4A3(76)W", ["M4A3 76 W", "M4A3 (76) W", "M4A3(76)"], []),
+  ("a3e2", "M4A3E2 Jumbo", ["M4A3E2", "Sherman Jumbo", "Jumbo"], ["M4A3E2 Jumbo", "M4A3E2"]),
+  ("a3e8", "M4A3E8", ["Easy Eight", "M4A3E8 Easy Eight", "M4A3E8 Sherman"], []),
+  ("a4", "M4A4", ["M4A4 Sherman"], []),
+  ("firefly", "Sherman Firefly", ["Firefly", "Sherman VC", "M4A4 Firefly", "Sherman Vc Firefly"], ["Sherman Firefly"]),
+ ],
+ "panzer4": [
+  ("d", "Panzer IV Ausf. D", ["Pz IV D"], ["Panzerkampfwagen IV Ausführung D"]),
+  ("f2", "Panzer IV Ausf. F2", ["Pz IV F2", "Panzer IV F2"], ["Panzerkampfwagen IV Ausführung F2"]),
+  ("g", "Panzer IV Ausf. G", ["Pz IV G"], ["Panzerkampfwagen IV Ausführung G"]),
+  ("h", "Panzer IV Ausf. H", ["Pz IV H"], ["Panzerkampfwagen IV Ausführung H"]),
+  ("j", "Panzer IV Ausf. J", ["Pz IV J"], ["Panzerkampfwagen IV Ausführung J"]),
+ ],
+ "panzer3": [
+  ("j", "Panzer III Ausf. J", ["Pz III J"], ["Panzerkampfwagen III Ausführung J"]),
+  ("l", "Panzer III Ausf. L", ["Pz III L"], ["Panzerkampfwagen III Ausführung L"]),
+  ("m", "Panzer III Ausf. M", ["Pz III M"], ["Panzerkampfwagen III Ausführung M"]),
+  ("n", "Panzer III Ausf. N", ["Pz III N"], ["Panzerkampfwagen III Ausführung N"]),
+ ],
+ "panther": [
+  ("d", "Panther Ausf. D", ["Panther D"], ["Panzerkampfwagen V Panther Ausführung D"]),
+  ("a", "Panther Ausf. A", ["Panther A"], ["Panzerkampfwagen V Panther Ausführung A"]),
+  ("g", "Panther Ausf. G", ["Panther G"], ["Panzerkampfwagen V Panther Ausführung G"]),
+ ],
+ "tiger2": [
+  ("porsche", "Tiger II (Porsche turret)", ["King Tiger Porsche turret", "Tiger II Porsche"], ["Panzerkampfwagen VI Tiger II with Porsche turret"]),
+ ],
+ "t34": [
+  ("76", "T-34-76", ["T-34/76", "T34/76", "T-34 Model 1940", "T-34 Model 1941", "T-34 Model 1942", "T-34 Model 1943"], ["T-34-76 tanks", "T-34-76"]),
+  ("85", "T-34-85", ["T-34/85", "T34/85", "T-34-85 Model 1944"], ["T-34-85 tanks", "T-34-85"]),
+ ],
+ "kv1": [("kv1s", "KV-1S", ["KV1S"], ["KV-1S"])],
+ "type99": [("99", "Type 99", ["ZTZ-99"], ["Type 99"]), ("99a", "Type 99A", ["ZTZ-99A", "Type 99A2"], ["Type 99A"])],
+ "type59": [
+  ("59", "Type 59", ["ZTZ-59"], ["Type 59 tank"]), ("69", "Type 69", ["ZTZ-69"], ["Type 69 tank", "Type 69"]),
+  ("79", "Type 79", ["ZTZ-79"], ["Type 79"]), ("59d", "Type 59D", ["ZTZ-59D"], ["Type 59D"]),
+ ],
+ "k1": [("k1", "K1", ["K1 88-Tank", "Type 88"], ["K1 88-Tank"]), ("k1a1", "K1A1", [], []), ("k1a2", "K1A2", [], [])],
+ "amx30": [("amx30", "AMX-30", ["AMX-30 (original)"], ["AMX-30"]), ("b2", "AMX-30B2", ["AMX 30 B2"], [])],
+}

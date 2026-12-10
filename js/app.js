@@ -34,7 +34,7 @@
   const cfg = {
     classes: new Set(["light", "medium", "heavy", "mbt"]),
     filter: "all", eras: new Set(), groups: new Set(), lookalike: "any", country: "",
-    view: "full", part: "any", len: 0, hints: true,
+    view: "full", part: "any", len: 0, hints: true, level: "variant",
   };
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem("tt." + k)) ?? d; } catch (e) { return d; } },
@@ -45,7 +45,7 @@
 
   /* ------------------------------------------------------------------ boot */
   const optional = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
-  Promise.all([fetch("data/tanks.json?v=4").then(r => r.json()), optional("data/images.json?v=4")])
+  Promise.all([fetch("data/tanks.json?v=5").then(r => r.json()), optional("data/images.json?v=5")])
     .then(([roster, im]) => {
       DATA = { vehicles: roster.tanks, lookalikes: roster.lookalikes };
       IMAGES = im || {};
@@ -124,13 +124,18 @@
     $("#part-help").classList.toggle("hidden", cfg.view !== "part");
     document.querySelectorAll("#view-tabs button").forEach(b => b.classList.toggle("active", b.dataset.view === cfg.view));
     document.querySelectorAll("#len-tabs button").forEach(b => b.classList.toggle("active", +b.dataset.len === cfg.len));
+    document.querySelectorAll("#level-tabs button").forEach(b => b.classList.toggle("active", b.dataset.level === cfg.level));
+    $("#level-help").textContent = cfg.level === "variant"
+      ? "You must name the exact variant, e.g. T-72B3 or M1A2 SEPv3. Naming only the family (\"T-72\") tells you you're close but doesn't score. Vehicles without variants just need their name."
+      : "Any variant of the right family counts, e.g. \"T-72\" or \"T-72B3\" for any T-72.";
     updatePool();
   }
   document.querySelectorAll("#view-tabs button").forEach(b => b.onclick = () => { cfg.view = b.dataset.view; buildMenu(); });
   document.querySelectorAll("#len-tabs button").forEach(b => b.onclick = () => { cfg.len = +b.dataset.len; buildMenu(); });
+  document.querySelectorAll("#level-tabs button").forEach(b => b.onclick = () => { cfg.level = b.dataset.level; buildMenu(); });
   $("#opt-hints").onchange = e => { cfg.hints = e.target.checked; };
 
-  function classFiltered() { return DATA.vehicles.filter(v => cfg.classes.has(v.cls)); }
+  function classFiltered() { return DATA.vehicles.filter(v => cfg.classes.has(v.cls) && (cfg.level === "family" ? v.isFamily : v.isVariant)); }
   function lookalikeSets() {
     return DATA.lookalikes.filter(l => l.members.filter(m => cfg.classes.has(BYID[m].cls)).length >= 2);
   }
@@ -142,7 +147,7 @@
     if (cfg.filter === "look") {
       const sets = cfg.lookalike === "any" ? lookalikeSets() : lookalikeSets().filter(l => l.id === cfg.lookalike);
       const ids = new Set(sets.flatMap(l => l.members));
-      vs = vs.filter(v => ids.has(v.id));
+      vs = vs.filter(v => ids.has(v.family));
     }
     return vs;
   }
@@ -380,7 +385,7 @@
     if (game.state !== "asking") return;
     const text = $("#answer").value;
     if (!text.trim()) return;
-    resolve(Matcher.judge(text, game.q.v, INDEX), text);
+    resolve(Matcher.judge(text, game.q.v, INDEX, cfg.level), text);
   });
   $("#btn-skip").onclick = () => { if (game && game.state === "asking") resolve({ kind: "skip" }, ""); };
   $("#btn-next").onclick = () => nextQuestion();
@@ -391,7 +396,7 @@
     const cls = (CLASSES.find(c => c[0] === v.cls) || [0, v.cls])[1];
     if (game.hinted === 1) $("#hint").textContent = `Hint: ${v.country} - ${cls.toLowerCase()}.`;
     else {
-      const name = v.name, shape = name.replace(/[A-Za-z0-9]/g, (c, i) => i === 0 ? c : "_");
+      const name = cfg.level === "family" ? v.familyName : v.name, shape = name.replace(/[A-Za-z0-9]/g, (c, i) => i === 0 ? c : "_");
       $("#hint").textContent = `Hint: ${v.country} - ${cls.toLowerCase()}. Name: ${shape}`;
     }
   };
@@ -421,15 +426,18 @@
       case "exact": msg = game.hinted ? "Correct (with a hint, half a point)" : "Correct!"; break;
       case "variant": msg = "Correct - right vehicle, and your variant is fine"; break;
       case "typo": msg = "Correct - minor typo forgiven"; break;
+      case "family": msg = `Right family, wrong level - you need the exact variant (${v.familyName} → ?)`; break;
+      case "sibling": msg = `Right family, wrong variant - you said ${verdict.tank.name}`; break;
       case "other": msg = `Not this one - you said ${verdict.tank.name}`; break;
       case "skip": msg = "Skipped"; break;
       default: msg = "Not quite";
     }
     $("#fb-verdict").textContent = msg;
-    $("#fb-name").textContent = v.name;
+    const shownName = cfg.level === "family" ? v.familyName : v.name;
+    $("#fb-name").textContent = shownName;
     const era = v.eras.map(e => (ERAS.find(x => x[0] === e) || [0, e])[1]).join(" / ");
     const cls = (CLASSES.find(c => c[0] === v.cls) || [0, v.cls])[1];
-    $("#fb-meta").textContent = `${v.country} · ${cls} · ${era}` + (v.aliases && v.aliases.length ? ` · also: ${v.aliases.slice(0, 4).join(", ")}` : "");
+    $("#fb-meta").textContent = `${v.country} · ${cls} · ${era}` + (cfg.level === "variant" && v.isVariant && !v.isFamily ? ` · ${v.familyName} family` : "") + (v.aliases && v.aliases.length ? ` · also: ${v.aliases.slice(0, 4).join(", ")}` : "");
     let tell = v.tell || "";
     if (verdict.kind === "other" && verdict.tank.tell) tell += `  (${verdict.tank.name}: ${verdict.tank.tell})`;
     $("#fb-tell").textContent = tell;
@@ -456,7 +464,7 @@
     if (g.misses.length) box.append(el("h2", {}, "Ones to revisit"));
     g.misses.forEach(m => box.append(el("div", { class: "miss" },
       el("img", { src: imgUrl(m.im, null).replace(/\/\d+px-/, "/500px-"), alt: m.v.name, loading: "lazy", referrerpolicy: "no-referrer" }),
-      el("div", {}, el("strong", {}, m.v.name), el("div", { class: "muted small" }, m.text ? `You said: ${m.text}` : "Skipped"), el("div", { class: "small" }, m.v.tell || "")))));
+      el("div", {}, el("strong", {}, cfg.level === "family" ? m.v.familyName : m.v.name), el("div", { class: "muted small" }, m.text ? `You said: ${m.text}` : "Skipped"), el("div", { class: "small" }, m.v.tell || "")))));
     show("results");
     game = null;
   }

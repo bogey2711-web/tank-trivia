@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tank Trivia - learn to tell armoured vehicles apart</title>
 <meta name="description" content="Name the tank from a photo. Eras, look-alike sets, regions, and part-focus modes with many randomised photos per vehicle.">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 <header class="top">
@@ -47,7 +47,16 @@
     </div>
 
     <div class="card">
-      <h2>4 &middot; Game length</h2>
+      <h2>4 &middot; How precise?</h2>
+      <div class="row tabs" id="level-tabs">
+        <button data-level="variant" class="active">Exact variant</button>
+        <button data-level="family">Family only</button>
+      </div>
+      <p class="muted small" id="level-help"></p>
+    </div>
+
+    <div class="card">
+      <h2>5 &middot; Game length</h2>
       <div class="row tabs" id="len-tabs">
         <button data-len="0" class="active">Endless</button>
         <button data-len="10">10 rounds</button>
@@ -135,8 +144,8 @@
 
 <footer>Photos &copy; their respective authors, via Wikimedia Commons. Vehicle names and trivia are for learning.</footer>
 
-<script src="js/matcher.js?v=4"></script>
-<script src="js/live.js?v=4"></script>
-<script src="js/app.js?v=4"></script>
+<script src="js/matcher.js?v=5"></script>
+<script src="js/live.js?v=5"></script>
+<script src="js/app.js?v=5"></script>
 </body>
 </html>
