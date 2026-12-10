@@ -45,7 +45,7 @@
 
   /* ------------------------------------------------------------------ boot */
   const optional = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
-  Promise.all([fetch("data/tanks.json?v=5").then(r => r.json()), optional("data/images.json?v=5")])
+  Promise.all([fetch("data/tanks.json?v=6").then(r => r.json()), optional("data/images.json?v=6")])
     .then(([roster, im]) => {
       DATA = { vehicles: roster.tanks, lookalikes: roster.lookalikes };
       IMAGES = im || {};
