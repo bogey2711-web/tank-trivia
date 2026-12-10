@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tank Trivia - learn to tell armoured vehicles apart</title>
+<meta name="description" content="Name the tank from a photo. Eras, look-alike sets, regions, and part-focus modes with many randomised photos per vehicle.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" id="brand">TANK<span>TRIVIA</span></a>
+  <nav>
+    <button class="link" id="nav-stats">Stats</button>
+    <button class="link" id="nav-credits">Photo credits</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ MENU ============ -->
+  <section id="screen-menu" class="screen">
+    <h1>Name that vehicle</h1>
+    <p class="lead">Photos are randomised from a pool of many per vehicle, so you learn the shape, not the picture. Answers are forgiving: <code>panzer 4</code>, <code>Pz.Kpfw. IV</code> and <code>Panzer IV Ausf. H</code> all count.</p>
+
+    <div class="card">
+      <h2>1 &middot; Which vehicles?</h2>
+      <div class="row presets" id="preset-row"></div>
+      <label class="sub">Vehicle classes <span class="muted">(tick any combination)</span></label>
+      <div class="chips" id="class-chips"></div>
+    </div>
+
+    <div class="card">
+      <h2>2 &middot; Narrow by&hellip;</h2>
+      <div class="row tabs" id="filter-tabs"></div>
+      <div id="filter-body" class="chips"></div>
+      <p class="muted small" id="filter-help"></p>
+    </div>
+
+    <div class="card">
+      <h2>3 &middot; What do you see?</h2>
+      <div class="row tabs" id="view-tabs">
+        <button data-view="full" class="active">Full vehicle</button>
+        <button data-view="part">Focus on a part</button>
+      </div>
+      <div id="part-body" class="chips hidden"></div>
+      <p class="muted small hidden" id="part-help">Part crops are estimated from tags on each photo, so an occasional crop will be off &mdash; use the flag button to hide it.</p>
+    </div>
+
+    <div class="card">
+      <h2>4 &middot; Game length</h2>
+      <div class="row tabs" id="len-tabs">
+        <button data-len="0" class="active">Endless</button>
+        <button data-len="10">10 rounds</button>
+        <button data-len="20">20 rounds</button>
+      </div>
+      <label class="check"><input type="checkbox" id="opt-hints" checked> Allow hints (first letter / length)</label>
+    </div>
+
+    <div class="startbar">
+      <div id="pool-info" class="muted"></div>
+      <button class="primary" id="btn-start">Start</button>
+    </div>
+  </section>
+
+  <!-- ============ GAME ============ -->
+  <section id="screen-game" class="screen hidden">
+    <div class="hud">
+      <button class="link" id="btn-quit">&larr; Menu</button>
+      <div class="hudstats">
+        <span id="hud-round"></span>
+        <span id="hud-score"></span>
+        <span id="hud-streak"></span>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <canvas id="canvas"></canvas>
+      <div class="spinner hidden" id="spinner">loading photo&hellip;</div>
+      <div class="badge" id="stage-badge"></div>
+    </div>
+    <form id="answer-form" autocomplete="off">
+      <input id="answer" type="text" placeholder="Type the name (e.g. T-72, Panzer IV, M1 Abrams)" autocapitalize="off" autocorrect="off" spellcheck="false">
+      <button type="submit" class="primary" id="btn-submit">Guess</button>
+      <button type="button" id="btn-hint">Hint</button>
+      <button type="button" id="btn-skip">Don't know</button>
+    </form>
+    <div id="hint" class="muted"></div>
+
+    <div id="feedback" class="feedback hidden">
+      <div id="fb-verdict" class="verdict"></div>
+      <div id="fb-name" class="fbname"></div>
+      <div id="fb-meta" class="muted"></div>
+      <p id="fb-tell"></p>
+      <div id="fb-credit" class="muted small"></div>
+      <div class="row">
+        <button class="primary" id="btn-next">Next &rarr;</button>
+        <button id="btn-flag" title="Hide this photo or crop from now on (stored in your browser)">Flag bad photo / crop</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section id="screen-results" class="screen hidden">
+    <h1>Round over</h1>
+    <div class="bigscore" id="res-score"></div>
+    <div id="res-misses"></div>
+    <div class="row">
+      <button class="primary" id="btn-again">Play again</button>
+      <button id="btn-menu2">Menu</button>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section id="screen-stats" class="screen hidden">
+    <h1>Your stats</h1>
+    <p class="muted">Stored only in this browser. Vehicles you miss come up more often.</p>
+    <div id="stats-body"></div>
+    <div class="row">
+      <button id="btn-reset">Reset stats</button>
+      <button id="btn-menu3">Back</button>
+    </div>
+    <h2>Flagged photos</h2>
+    <p class="muted small">Photos/crops you flagged are hidden for you. Copy the list if you want to report them.</p>
+    <textarea id="flag-list" readonly rows="4"></textarea>
+    <div class="row"><button id="btn-clearflags">Un-hide all</button></div>
+  </section>
+
+  <!-- ============ CREDITS ============ -->
+  <section id="screen-credits" class="screen hidden">
+    <h1>Photo credits</h1>
+    <p class="muted">All photos are hotlinked from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> under free licences. Each link goes to the file page with full author and licence details.</p>
+    <div id="credits-body"></div>
+    <button id="btn-menu4">Back</button>
+  </section>
+</main>
+
+<footer>Photos &copy; their respective authors, via Wikimedia Commons. Vehicle names and trivia are for learning.</footer>
+
+<script src="js/matcher.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
